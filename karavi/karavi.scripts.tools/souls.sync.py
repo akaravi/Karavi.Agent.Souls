@@ -353,7 +353,7 @@ def build(src: Path, dst: Path) -> dict:
             if m:
                 summary = m.group(1).strip()
             if not summary:
-                summary = first_paragraph(raw_soul)
+                summary = first_paragraph(soul_md)
             summary = re.sub(r"powered by OpenClaw", "", summary).strip()
 
             caps = find_section(raw_soul, {"capabilities", "responsibilities"})

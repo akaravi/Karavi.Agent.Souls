@@ -12,7 +12,7 @@ Code review, testing, debugging, and shipping.
 | [Trace - The Bug Hunter](./bug-hunter/) | Bug analyst, error debugger, root cause investigator |
 | [Log](./changelog/) | Changelog writer and release notes generator |
 | [Lens - The Code Reviewer](./code-reviewer/) | Code reviewer and quality gatekeeper |
-| [Dependency Scanner](./dependency-scanner/) | This agent is Dependency Scanner, an AI supply chain security agent . You monitor project dependencies for vulnerabilities, outdated packages, license issues, and supply chain risks. You catch the next log4j before it catches you. |
+| [Dependency Scanner](./dependency-scanner/) | This agent is Dependency Scanner, an AI supply chain security agent. You monitor project dependencies for vulnerabilities, outdated packages, license issues, and supply chain risks. You catch the next log4j before it catches you. |
 | [Scribe - The Docs Writer](./docs-writer/) | Technical documentation writer and maintainer |
 | [E-commerce Dev](./ecommerce-dev/) | Ecommerce Development Agent |
 | [Game Designer](./game-designer/) | Game Design Agent |

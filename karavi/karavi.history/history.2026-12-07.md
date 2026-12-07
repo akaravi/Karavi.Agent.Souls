@@ -35,3 +35,9 @@
   adapted per role (stack-wide vs browser/UI). Extended `souls.sync.py` to index and
   document locally-authored souls without overwriting them; library total is now 199
   souls across 25 categories.
+- Added `karavi/karavi.scripts.tools/souls.readme.py`: generates the repository-root
+  bilingual (Persian/English) `README.md` from `souls/souls.json` + `souls/i18n/fa.json`
+  — iconised category index plus a per-category table with a Persian description, the
+  English role, and links for all 199 souls and their `SOUL.md`. It hard-fails if the
+  Persian catalog's id set differs from `souls.json` (missing/extra/empty) and falls
+  back to the English summary where a soul has no role.

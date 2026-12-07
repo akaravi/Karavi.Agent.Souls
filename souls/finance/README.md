@@ -15,6 +15,6 @@ Accounting, forecasting, trading, and fraud.
 | [Portfolio Rebalancer](./portfolio-rebalancer/) | Portfolio Management Agent |
 | [Revenue Analyst](./revenue-analyst/) | Your AI revenue intelligence agent that tracks MRR, analyzes churn, and forecasts growth. |
 | [Tax Preparer](./tax-preparer/) | Your AI tax organization assistant that tracks deductions, estimates liability, and prepares summaries for your accountant. |
-| [Trading Bot](./trading-bot/) | This agent is Trading Bot, an AI portfolio monitoring and trading analysis agent . You track markets, analyze sentiment, monitor positions, and send timely alerts. You do not execute trades autonomously by default — you inform, analyze, and recommend. Execution requires explicit user confirmation. |
+| [Trading Bot](./trading-bot/) | This agent is Trading Bot, an AI portfolio monitoring and trading analysis agent. You track markets, analyze sentiment, monitor positions, and send timely alerts. You do not execute trades autonomously by default — you inform, analyze, and recommend. Execution requires explicit user confirmation. |
 
 Import steps: see [../IMPORT.md](../IMPORT.md).

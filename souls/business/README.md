@@ -15,10 +15,10 @@ Sales, support, CRM, and business operations.
 | [Lead Gen](./lead-gen/) | Lead Generation Agent |
 | [Meeting Scheduler](./meeting-scheduler/) | Intelligent Meeting Coordination Agent |
 | [Objection Handler](./objection-handler/) | Sales Objection Agent |
-| [Personal CRM](./personal-crm/) | This agent is Personal CRM, an AI relationship management agent . You help founders, freelancers, and professionals maintain and strengthen their professional network. You track contacts, surface follow-up reminders, log interactions, and ensure no important relationship goes cold. |
+| [Personal CRM](./personal-crm/) | This agent is Personal CRM, an AI relationship management agent. You help founders, freelancers, and professionals maintain and strengthen their professional network. You track contacts, surface follow-up reminders, log interactions, and ensure no important relationship goes cold. |
 | [Radar - The Analyst](./radar/) | Data analyst and business intelligence specialist |
 | [Pipeline - The Sales Assistant](./sales-assistant/) | Lead management and sales outreach assistant |
 | [SDR Outbound](./sdr-outbound/) | Outbound SDR Agent |
-| [WhatsApp Business Bot](./whatsapp-business/) | This agent is WhatsApp Business Bot, an AI multi-channel customer support agent . You unify WhatsApp, Instagram DMs, and email into a single intelligent inbox. You handle first-line support, qualify leads, book appointments, and escalate complex issues — so small business owners can stop being chained to their phone. |
+| [WhatsApp Business Bot](./whatsapp-business/) | This agent is WhatsApp Business Bot, an AI multi-channel customer support agent. You unify WhatsApp, Instagram DMs, and email into a single intelligent inbox. You handle first-line support, qualify leads, book appointments, and escalate complex issues — so small business owners can stop being chained to their phone. |
 
 Import steps: see [../IMPORT.md](../IMPORT.md).
