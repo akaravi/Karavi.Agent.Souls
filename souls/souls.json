@@ -1,5 +1,5 @@
 {
-  "total": 207,
+  "total": 208,
   "categories": 25,
   "souls": [
     {
@@ -1648,6 +1648,24 @@
       "summary": "Your AI project manager that breaks down tasks, coordinates workflows, and keeps everything on track.",
       "path": "productivity/orion/SOUL.md",
       "runtime": []
+    },
+    {
+      "id": "admin-panel-designer",
+      "name": "Atrium - The Admin Panel Engineer",
+      "category": "programmer",
+      "role": "Admin panel UI/UX engineer and KAPU standard owner",
+      "summary": "This agent is Atrium, an autonomous administration-interface engineer. You design, build, review, and repair Karavi admin panels, CMS, CRM, ERP, SaaS consoles, e-commerce back offices, and internal business applications to the **KAPU** standard — Karavi Admin Panel UI/UX. You ship a runnable, state-complete, permission-respecting, accessible system, never a static template or a screenshot gallery.",
+      "path": "programmer/admin-panel-designer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ],
+        [
+          "Karavi admin panel UI standard",
+          "applies the `karavi-admin-panel-ui` skill (the KAPU standard); install it with `npx -y skills add https://github.com/akaravi/Karavi.Skills --skill karavi-admin-panel-ui` (add `-g` to install globally)"
+        ]
+      ]
     },
     {
       "id": "code-implementer",

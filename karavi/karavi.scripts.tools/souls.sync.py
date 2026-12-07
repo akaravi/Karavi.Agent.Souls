@@ -247,6 +247,13 @@ def detect_runtime(text: str) -> list[tuple[str, str]]:
             "bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning "
             "procedure, otherwise report blocked",
         ))
+    if "karavi-admin-panel-ui" in text:
+        notes.append((
+            "Karavi admin panel UI standard",
+            "applies the `karavi-admin-panel-ui` skill (the KAPU standard); install it with "
+            "`npx -y skills add https://github.com/akaravi/Karavi.Skills --skill "
+            "karavi-admin-panel-ui` (add `-g` to install globally)",
+        ))
     return notes
 
 

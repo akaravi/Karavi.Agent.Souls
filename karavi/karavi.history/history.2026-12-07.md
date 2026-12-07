@@ -73,3 +73,24 @@
 - Added `souls/programmer/performance-engineer` (Tachyon) — measure → find bottleneck →
   optimize with before/after numbers; correctness/safety as hard constraints. Library is
   now 207 souls across 25 categories.
+
+## souls/programmer/admin-panel-designer added
+- Added the locally-authored soul `admin-panel-designer` (Atrium) — admin panel
+  UI/UX engineer that applies the KAPU standard, sourced from the
+  `karavi-admin-panel-ui` skill (62 KAPU IDs + UX/async/refresh/health/dashboard
+  sub-IDs, references, master prompt). Ships `SOUL.md` + hand-written `README.md`.
+- Recorded the `karavi-admin-panel-ui` install command in the soul docs and, via
+  `detect_runtime`, in `souls.json` `runtime`. Library is now 208 souls; the
+  `programmer` category has 10.
+- Updated the Persian catalog (`i18n/fa.json`), regenerated `souls.json`, the
+  category READMEs, and the root bilingual `README.md`; refreshed stale counts in
+  `souls/README.md` (199→208, devops 10→11, programmer 2→10, runtime set 22→23).
+- Executed the documented install command
+  `npx -y skills add https://github.com/akaravi/Karavi.Skills --skill karavi-admin-panel-ui`
+  (exit 0). It targets the project-local `.agents/skills/` and creates `.claude/` +
+  `skills-lock.json`; per the global-only Karavi skill policy those artifacts were
+  removed and the canonical global copy at `~/.agents/skills/karavi-admin-panel-ui/`
+  (readable `SKILL.md`, 18 references) is the verified entrypoint.
+- Corrected the soul docs: the `karavi-admin-panel-ui` skill is the KAPU domain
+  authority, so a missing/unreadable skill is a **blocked** KAPU work item, not a
+  fallback to a self-authored summary.

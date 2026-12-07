@@ -1,6 +1,6 @@
 # 🧠 Karavi Agent Souls
 
-A portable library of **199 agent "souls"** across **25 categories** — reusable
+A portable library of **208 agent "souls"** across **25 categories** — reusable
 personas you can import into **any** software that supports agent bots.
 
 A *soul* is a plain-Markdown persona file (`SOUL.md`): identity, responsibilities,
@@ -33,7 +33,7 @@ souls/
 `souls.json` is the index a program can read:
 
 ```json
-{ "total": 199, "categories": 25,
+{ "total": 208, "categories": 25,
   "souls": [ { "id": "code-reviewer", "name": "Lens - The Code Reviewer",
                "category": "development", "role": "...", "path": "development/code-reviewer/SOUL.md" } ] }
 ```
@@ -72,7 +72,7 @@ step, or a `video_generate` tool. Those are requirements of a specific runtime a
 must be mapped to your platform's equivalent (or dropped) before use.
 
 Souls that carry such references are listed in `souls.json` under the `runtime`
-field and show a **Runtime notes** section in their README. Current set (22):
+field and show a **Runtime notes** section in their README. Current set (23):
 
 | Soul | Runtime-specific reference |
 |---|---|
@@ -97,6 +97,7 @@ field and show a **Runtime notes** section in their README. Current set (22):
 | [`documentation-engineer`](./programmer/documentation-engineer/) | Karavi skill suite (required) |
 | [`debug-engineer`](./programmer/debug-engineer/) | Karavi skill suite (required) |
 | [`performance-engineer`](./programmer/performance-engineer/) | Karavi skill suite (required) |
+| [`admin-panel-designer`](./programmer/admin-panel-designer/) | KAPU admin panel UI standard (`karavi-admin-panel-ui`) + Karavi skill suite (required) |
 | [`deploy-monitor`](./devops/deploy-monitor/) | Karavi skill suite (required) |
 
 For a fully runtime-neutral import, use the **prompt-only path** in
@@ -116,7 +117,7 @@ integration lines you cannot satisfy.
 | [🤝 customer-success](./customer-success/) | 2 | Onboarding, retention, and NPS follow-up. |
 | [📊 data](./data/) | 9 | Pipelines, analytics, SQL, and data cleaning. |
 | [💻 development](./development/) | 19 | Code review, testing, debugging, and shipping. |
-| [🛠️ devops](./devops/) | 10 | Infrastructure, deploys, incidents, and monitoring. |
+| [🛠️ devops](./devops/) | 11 | Infrastructure, deploys, incidents, and monitoring. |
 | [🛒 ecommerce](./ecommerce/) | 7 | Listings, pricing, inventory, and reviews. |
 | [🎓 education](./education/) | 8 | Tutoring, grading, curriculum, and study. |
 | [💰 finance](./finance/) | 10 | Accounting, forecasting, trading, and fraud. |
@@ -133,7 +134,7 @@ integration lines you cannot satisfy.
 | [🔐 security](./security/) | 6 | Auditing, threats, phishing, and hardening. |
 | [🚚 supply-chain](./supply-chain/) | 3 | Inventory, routing, and vendors. |
 | [☎️ voice](./voice/) | 3 | Calls, reception, and voicemail. |
-| [🧑‍💻 programmer](./programmer/) | 2 | Full-stack and UI engineering souls. |
+| [🧑‍💻 programmer](./programmer/) | 10 | Full-stack, UI, and admin-panel engineering souls. |
 
 Each category has its own `README.md` listing its souls.
 
@@ -154,7 +155,7 @@ It behaves differently for the two kinds of soul:
 - **Locally-authored souls** — currently `programmer/`
   (`full-stack-programmer`, `ui-programmer`, `code-implementer`, `security-reviewer`,
   `software-architect`, `qa-engineer`, `documentation-engineer`, `debug-engineer`,
-  `performance-engineer`) and `devops/deploy-monitor` — are **never rewritten**. The tool
+  `performance-engineer`, `admin-panel-designer`) and `devops/deploy-monitor` — are **never rewritten**. The tool
   only *indexes* them (so they appear in `souls.json`) and regenerates their category
   `README.md`; their `SOUL.md` and hand-written `README.md` are left untouched.
 

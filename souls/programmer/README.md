@@ -2,10 +2,11 @@
 
 Software engineering souls that build, review, repair, and test code.
 
-9 souls in this category.
+10 souls in this category.
 
 | Soul | Role |
 |---|---|
+| [Atrium - The Admin Panel Engineer](./admin-panel-designer/) | Admin panel UI/UX engineer and KAPU standard owner |
 | [Anvil - The Code Implementer](./code-implementer/) | Implementation and test engineer |
 | [Pinpoint - The Debug Engineer](./debug-engineer/) | Failure reproduction, fault isolation, and repair engineer |
 | [Quill - The Documentation Engineer](./documentation-engineer/) | Technical documentation author and maintainer |

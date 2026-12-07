@@ -1,8 +1,8 @@
 # 🧠 Karavi Agent Souls
 
-کتابخانهٔ قابل‌حمل **207 soul** عامل هوش مصنوعی در **25 دسته** — پرسوناهای متنِ Markdown که می‌توانید در هر نرم‌افزاری که از بات عامل پشتیبانی می‌کند (Claude Code، Codex/omp، Cursor، Cline، Windsurf، Copilot، Gemini CLI، Aider، OpenClaw یا هر بات چت/API) کپی کنید و استفاده کنید.
+کتابخانهٔ قابل‌حمل **208 soul** عامل هوش مصنوعی در **25 دسته** — پرسوناهای متنِ Markdown که می‌توانید در هر نرم‌افزاری که از بات عامل پشتیبانی می‌کند (Claude Code، Codex/omp، Cursor، Cline، Windsurf، Copilot، Gemini CLI، Aider، OpenClaw یا هر بات چت/API) کپی کنید و استفاده کنید.
 
-A portable, tool-agnostic library of **207 agent souls** across **25 categories** — plain-Markdown personas you can drop into **any** software that supports agent bots. A *soul* is one `SOUL.md` file: identity, responsibilities, rules, and examples. No keys, no framework, no lock-in.
+A portable, tool-agnostic library of **208 agent souls** across **25 categories** — plain-Markdown personas you can drop into **any** software that supports agent bots. A *soul* is one `SOUL.md` file: identity, responsibilities, rules, and examples. No keys, no framework, no lock-in.
 
 > 🧩 پرسوناها متنِ قابل‌حمل‌اند؛ اگر soulی به یک ابزار/زیرساخت مشخص وابسته باشد، در README خودش به‌صورت **Runtime notes** علامت خورده و باید per-runtime سازگار شود.  
 > Souls that name a concrete integration (an OpenClaw gateway, `video_generate`, the Karavi skill suite) carry a **Runtime notes** section and must be adapted per runtime.
@@ -46,7 +46,7 @@ A portable, tool-agnostic library of **207 agent souls** across **25 categories*
 | 22 | [🔐 امنیت — security](souls/security/) | 6 | ممیزی، تهدید، فیشینگ و سخت‌سازی. |
 | 23 | [🚚 زنجیرهٔ تأمین — supply-chain](souls/supply-chain/) | 3 | موجودی، مسیریابی و تأمین‌کنندگان. |
 | 24 | [☎️ صدا — voice](souls/voice/) | 3 | تماس، پذیرش تلفنی و پیام صوتی. |
-| 25 | [🧑‍💻 برنامه‌نویسی — programmer](souls/programmer/) | 9 | مهندسی نرم‌افزار: ساخت، بازبینی، تعمیر و تست کد — full-stack، UI، و پیاده‌سازی+تست. |
+| 25 | [🧑‍💻 برنامه‌نویسی — programmer](souls/programmer/) | 10 | مهندسی نرم‌افزار: ساخت، بازبینی، تعمیر و تست کد — full-stack، UI، و پیاده‌سازی+تست. |
 
 ## 📚 دسته‌ها و soulها / Categories & souls
 
@@ -493,13 +493,14 @@ A portable, tool-agnostic library of **207 agent souls** across **25 categories*
 **فارسی:** مهندسی نرم‌افزار: ساخت، بازبینی، تعمیر و تست کد — full-stack، UI، و پیاده‌سازی+تست.
 **English:** Software engineering souls that build, review, repair, and test code.
 
-دسته / folder: [`souls/programmer/`](souls/programmer/) · 9 soul
+دسته / folder: [`souls/programmer/`](souls/programmer/) · 10 soul
 
 | Soul | توضیح فارسی / Persian | نقش / Role (EN) | فایل / File |
 |---|---|---|---|
 | [Aegis - The Security Reviewer](souls/programmer/security-reviewer/) | بازبینی امنیتی کد و بررسی آسیب‌پذیری‌ها (SAST/SCA) | Secure code reviewer and vulnerability assessor | [SOUL.md](souls/programmer/security-reviewer/SOUL.md) |
 | [Anvil - The Code Implementer](souls/programmer/code-implementer/) | پیاده‌سازی کد و نوشتن و اجرای تست‌ها (مهندس پیاده‌سازی) | Implementation and test engineer | [SOUL.md](souls/programmer/code-implementer/SOUL.md) |
 | [Atlas - The Full-Stack Programmer](souls/programmer/full-stack-programmer/) | مهندس نرم‌افزار full-stack و محقق خودکار باگ (ریشه‌یابی) | Full-stack software engineer and autonomous bug investigator | [SOUL.md](souls/programmer/full-stack-programmer/SOUL.md) |
+| [Atrium - The Admin Panel Engineer](souls/programmer/admin-panel-designer/) | طراحی و ساخت پنل مدیریت بر پایهٔ استاندارد KAPU (طراحی، رفتار، دسترس‌پذیری و شواهد) | Admin panel UI/UX engineer and KAPU standard owner | [SOUL.md](souls/programmer/admin-panel-designer/SOUL.md) |
 | [Crucible - The Test & QA Engineer](souls/programmer/qa-engineer/) | نوشتن تست و بررسی کیفیت نرم‌افزار (QA) | Test authoring and quality assessment engineer | [SOUL.md](souls/programmer/qa-engineer/SOUL.md) |
 | [Lattice - The Software Architect](souls/programmer/software-architect/) | بازبینی معماری نرم‌افزار و ارزیابی ساختار و طراحی پروژه | Software architecture reviewer and design advisor | [SOUL.md](souls/programmer/software-architect/SOUL.md) |
 | [Pinpoint - The Debug Engineer](souls/programmer/debug-engineer/) | دیباگ و رفع خطا (بازتولید، ریشه‌یابی و اصلاح) | Failure reproduction, fault isolation, and repair engineer | [SOUL.md](souls/programmer/debug-engineer/SOUL.md) |
@@ -511,7 +512,7 @@ A portable, tool-agnostic library of **207 agent souls** across **25 categories*
 
 ## ⚖️ لایسنس و انتساب / License & attribution
 
-این کتابخانه شامل **207 soul** در **25 دسته** است. پرسوناهای upstream اقتباس‌شده از مجموعهٔ MIT [`awesome-openclaw-agents`](https://github.com/mergisi/awesome-openclaw-agents) هستند؛ دستهٔ `programmer/` محلی و متعلق به این مخزن است. جزئیات: [LICENSE](souls/LICENSE) · [ATTRIBUTION.md](souls/ATTRIBUTION.md).
+این کتابخانه شامل **208 soul** در **25 دسته** است. پرسوناهای upstream اقتباس‌شده از مجموعهٔ MIT [`awesome-openclaw-agents`](https://github.com/mergisi/awesome-openclaw-agents) هستند؛ دستهٔ `programmer/` محلی و متعلق به این مخزن است. جزئیات: [LICENSE](souls/LICENSE) · [ATTRIBUTION.md](souls/ATTRIBUTION.md).
 
 Upstream personas are adapted from the MIT-licensed `awesome-openclaw-agents` collection; the `programmer/` category is original to this repository. See [LICENSE](souls/LICENSE) and [ATTRIBUTION.md](souls/ATTRIBUTION.md).
 
