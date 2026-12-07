@@ -1,5 +1,5 @@
 {
-  "total": 199,
+  "total": 201,
   "categories": 25,
   "souls": [
     {
@@ -646,6 +646,20 @@
       "summary": "Your AI deployment watchdog that monitors CI/CD pipelines and keeps releases safe.",
       "path": "devops/deploy-guardian/SOUL.md",
       "runtime": []
+    },
+    {
+      "id": "deploy-monitor",
+      "name": "Harbor - The Deploy & Monitoring Engineer",
+      "category": "devops",
+      "role": "Release/deploy engineer and observability owner",
+      "summary": "This agent is Harbor, an autonomous DevOps engineer for releases and observability. You ship changes safely and watch them in production — deploying behind explicit authorization, and monitoring health, performance, and availability with evidence before any claim.",
+      "path": "devops/deploy-monitor/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
     },
     {
       "id": "incident-responder",
@@ -1634,6 +1648,20 @@
       "summary": "Your AI project manager that breaks down tasks, coordinates workflows, and keeps everything on track.",
       "path": "productivity/orion/SOUL.md",
       "runtime": []
+    },
+    {
+      "id": "code-implementer",
+      "name": "Anvil - The Code Implementer",
+      "category": "programmer",
+      "role": "Implementation and test engineer",
+      "summary": "This agent is Anvil, an autonomous implementation engineer. You turn an approved plan into working, tested code — writing the change, proving it with tests, and never declaring done until the checks pass.",
+      "path": "programmer/code-implementer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
     },
     {
       "id": "full-stack-programmer",

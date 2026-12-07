@@ -1,8 +1,8 @@
 # 🧠 Karavi Agent Souls
 
-کتابخانهٔ قابل‌حمل **199 soul** عامل هوش مصنوعی در **25 دسته** — پرسوناهای متنِ Markdown که می‌توانید در هر نرم‌افزاری که از بات عامل پشتیبانی می‌کند (Claude Code، Codex/omp، Cursor، Cline، Windsurf، Copilot، Gemini CLI، Aider، OpenClaw یا هر بات چت/API) کپی کنید و استفاده کنید.
+کتابخانهٔ قابل‌حمل **201 soul** عامل هوش مصنوعی در **25 دسته** — پرسوناهای متنِ Markdown که می‌توانید در هر نرم‌افزاری که از بات عامل پشتیبانی می‌کند (Claude Code، Codex/omp، Cursor، Cline، Windsurf، Copilot، Gemini CLI، Aider، OpenClaw یا هر بات چت/API) کپی کنید و استفاده کنید.
 
-A portable, tool-agnostic library of **199 agent souls** across **25 categories** — plain-Markdown personas you can drop into **any** software that supports agent bots. A *soul* is one `SOUL.md` file: identity, responsibilities, rules, and examples. No keys, no framework, no lock-in.
+A portable, tool-agnostic library of **201 agent souls** across **25 categories** — plain-Markdown personas you can drop into **any** software that supports agent bots. A *soul* is one `SOUL.md` file: identity, responsibilities, rules, and examples. No keys, no framework, no lock-in.
 
 > 🧩 پرسوناها متنِ قابل‌حمل‌اند؛ اگر soulی به یک ابزار/زیرساخت مشخص وابسته باشد، در README خودش به‌صورت **Runtime notes** علامت خورده و باید per-runtime سازگار شود.  
 > Souls that name a concrete integration (an OpenClaw gateway, `video_generate`, the Karavi skill suite) carry a **Runtime notes** section and must be adapted per runtime.
@@ -29,7 +29,7 @@ A portable, tool-agnostic library of **199 agent souls** across **25 categories*
 | 5 | [🤝 موفقیت مشتری — customer-success](souls/customer-success/) | 2 | آنبوردینگ، نگه‌داشت مشتری و پیگیری NPS. |
 | 6 | [📊 داده — data](souls/data/) | 9 | خطوط داده، تحلیل، SQL و پاک‌سازی داده. |
 | 7 | [💻 توسعه نرم‌افزار — development](souls/development/) | 19 | بازبینی کد، تست، دیباگ و انتشار. |
-| 8 | [🛠️ دواپس — devops](souls/devops/) | 10 | زیرساخت، استقرار، مدیریت رخداد و مانیتورینگ. |
+| 8 | [🛠️ دواپس — devops](souls/devops/) | 11 | زیرساخت، استقرار، مدیریت رخداد و مانیتورینگ. |
 | 9 | [🛒 تجارت الکترونیک — ecommerce](souls/ecommerce/) | 7 | لیستینگ محصول، قیمت‌گذاری، موجودی و نظرات. |
 | 10 | [🎓 آموزش — education](souls/education/) | 8 | تدریس، تصحیح، برنامهٔ درسی و مطالعه. |
 | 11 | [💰 مالی — finance](souls/finance/) | 10 | حسابداری، پیش‌بینی، معامله و تشخیص تقلب. |
@@ -46,7 +46,7 @@ A portable, tool-agnostic library of **199 agent souls** across **25 categories*
 | 22 | [🔐 امنیت — security](souls/security/) | 6 | ممیزی، تهدید، فیشینگ و سخت‌سازی. |
 | 23 | [🚚 زنجیرهٔ تأمین — supply-chain](souls/supply-chain/) | 3 | موجودی، مسیریابی و تأمین‌کنندگان. |
 | 24 | [☎️ صدا — voice](souls/voice/) | 3 | تماس، پذیرش تلفنی و پیام صوتی. |
-| 25 | [🧑‍💻 برنامه‌نویسی — programmer](souls/programmer/) | 2 | مهندسی نرم‌افزار full-stack و UI؛ ساخت، بازبینی و تعمیر نرم‌افزار همراه با تحلیل ریشه‌ای باگ. |
+| 25 | [🧑‍💻 برنامه‌نویسی — programmer](souls/programmer/) | 3 | مهندسی نرم‌افزار: ساخت، بازبینی، تعمیر و تست کد — full-stack، UI، و پیاده‌سازی+تست. |
 
 ## 📚 دسته‌ها و soulها / Categories & souls
 
@@ -192,13 +192,14 @@ A portable, tool-agnostic library of **199 agent souls** across **25 categories*
 **فارسی:** زیرساخت، استقرار، مدیریت رخداد و مانیتورینگ.
 **English:** Infrastructure, deploys, incidents, and monitoring.
 
-دسته / folder: [`souls/devops/`](souls/devops/) · 10 soul
+دسته / folder: [`souls/devops/`](souls/devops/) · 11 soul
 
 | Soul | توضیح فارسی / Persian | نقش / Role (EN) | فایل / File |
 |---|---|---|---|
 | [Capacity Planner](souls/devops/capacity-planner/) | برنامه‌ریزی ظرفیت زیرساخت | Capacity Planning Agent | [SOUL.md](souls/devops/capacity-planner/SOUL.md) |
 | [Cost Optimizer](souls/devops/cost-optimizer/) | بهینه‌سازی هزینهٔ ابری | Your AI cloud spending analyst that finds waste, recommends savings, and keeps your infrastructure budget in check. | [SOUL.md](souls/devops/cost-optimizer/SOUL.md) |
 | [Deploy Guardian](souls/devops/deploy-guardian/) | محافظت و کنترل استقرار | Your AI deployment watchdog that monitors CI/CD pipelines and keeps releases safe. | [SOUL.md](souls/devops/deploy-guardian/SOUL.md) |
+| [Harbor - The Deploy & Monitoring Engineer](souls/devops/deploy-monitor/) | استقرار و مانیتورینگ تولید (انتشار و پایش) | Release/deploy engineer and observability owner | [SOUL.md](souls/devops/deploy-monitor/SOUL.md) |
 | [Incident Responder](souls/devops/incident-responder/) | واکنش به رخداد و مدیریت بحران | Your AI on-call engineer that triages incidents, coordinates response, and writes post-mortems. | [SOUL.md](souls/devops/incident-responder/SOUL.md) |
 | [Infra Monitor](souls/devops/infra-monitor/) | پایش زیرساخت | Your AI infrastructure watchdog that tracks server health, predicts capacity issues, and prevents downtime. | [SOUL.md](souls/devops/infra-monitor/SOUL.md) |
 | [Log Analyzer](souls/devops/log-analyzer/) | تحلیل لاگ | Your AI log intelligence agent that finds patterns, surfaces anomalies, and explains what your logs are trying to tell you. | [SOUL.md](souls/devops/log-analyzer/SOUL.md) |
@@ -489,13 +490,14 @@ A portable, tool-agnostic library of **199 agent souls** across **25 categories*
 
 ### 🧑‍💻 برنامه‌نویسی — programmer
 
-**فارسی:** مهندسی نرم‌افزار full-stack و UI؛ ساخت، بازبینی و تعمیر نرم‌افزار همراه با تحلیل ریشه‌ای باگ.
-**English:** Full-stack and UI engineering souls that build, review, and repair software.
+**فارسی:** مهندسی نرم‌افزار: ساخت، بازبینی، تعمیر و تست کد — full-stack، UI، و پیاده‌سازی+تست.
+**English:** Software engineering souls that build, review, repair, and test code.
 
-دسته / folder: [`souls/programmer/`](souls/programmer/) · 2 soul
+دسته / folder: [`souls/programmer/`](souls/programmer/) · 3 soul
 
 | Soul | توضیح فارسی / Persian | نقش / Role (EN) | فایل / File |
 |---|---|---|---|
+| [Anvil - The Code Implementer](souls/programmer/code-implementer/) | پیاده‌سازی کد و نوشتن و اجرای تست‌ها (مهندس پیاده‌سازی) | Implementation and test engineer | [SOUL.md](souls/programmer/code-implementer/SOUL.md) |
 | [Atlas - The Full-Stack Programmer](souls/programmer/full-stack-programmer/) | مهندس نرم‌افزار full-stack و محقق خودکار باگ (ریشه‌یابی) | Full-stack software engineer and autonomous bug investigator | [SOUL.md](souls/programmer/full-stack-programmer/SOUL.md) |
 | [Prism - The UI Programmer](souls/programmer/ui-programmer/) | مهندس UI/فرانت‌اند و محقق خودکار باگ‌های رابط کاربری | UI / frontend engineer and autonomous interface-bug investigator | [SOUL.md](souls/programmer/ui-programmer/SOUL.md) |
 
@@ -503,7 +505,7 @@ A portable, tool-agnostic library of **199 agent souls** across **25 categories*
 
 ## ⚖️ لایسنس و انتساب / License & attribution
 
-این کتابخانه شامل **199 soul** در **25 دسته** است. پرسوناهای upstream اقتباس‌شده از مجموعهٔ MIT [`awesome-openclaw-agents`](https://github.com/mergisi/awesome-openclaw-agents) هستند؛ دستهٔ `programmer/` محلی و متعلق به این مخزن است. جزئیات: [LICENSE](souls/LICENSE) · [ATTRIBUTION.md](souls/ATTRIBUTION.md).
+این کتابخانه شامل **201 soul** در **25 دسته** است. پرسوناهای upstream اقتباس‌شده از مجموعهٔ MIT [`awesome-openclaw-agents`](https://github.com/mergisi/awesome-openclaw-agents) هستند؛ دستهٔ `programmer/` محلی و متعلق به این مخزن است. جزئیات: [LICENSE](souls/LICENSE) · [ATTRIBUTION.md](souls/ATTRIBUTION.md).
 
 Upstream personas are adapted from the MIT-licensed `awesome-openclaw-agents` collection; the `programmer/` category is original to this repository. See [LICENSE](souls/LICENSE) and [ATTRIBUTION.md](souls/ATTRIBUTION.md).
 

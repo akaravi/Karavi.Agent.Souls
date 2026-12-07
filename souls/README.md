@@ -72,7 +72,7 @@ step, or a `video_generate` tool. Those are requirements of a specific runtime a
 must be mapped to your platform's equivalent (or dropped) before use.
 
 Souls that carry such references are listed in `souls.json` under the `runtime`
-field and show a **Runtime notes** section in their README. Current set (14):
+field and show a **Runtime notes** section in their README. Current set (16):
 
 | Soul | Runtime-specific reference |
 |---|---|
@@ -90,6 +90,8 @@ field and show a **Runtime notes** section in their README. Current set (14):
 | [`multimedia-content-pipeline`](./marketing/multimedia-content-pipeline/) | `video_generate` |
 | [`full-stack-programmer`](./programmer/full-stack-programmer/) | Karavi skill suite (required) |
 | [`ui-programmer`](./programmer/ui-programmer/) | Karavi skill suite (required) |
+| [`code-implementer`](./programmer/code-implementer/) | Karavi skill suite (required) |
+| [`deploy-monitor`](./devops/deploy-monitor/) | Karavi skill suite (required) |
 
 For a fully runtime-neutral import, use the **prompt-only path** in
 [IMPORT.md](./IMPORT.md): paste `SOUL.md` as the system prompt and ignore any
@@ -143,10 +145,11 @@ It behaves differently for the two kinds of soul:
 
 - **Upstream souls** — it rewrites each `<category>/<soul>/SOUL.md` (upstream content
   with the "powered by OpenClaw" coupling removed) and that soul's `README.md`.
-- **Locally-authored souls** — currently the `programmer/` category
-  (`full-stack-programmer`, `ui-programmer`) — are **never rewritten**. The tool only
-  *indexes* them (so they appear in `souls.json`) and regenerates their category
-  `README.md`; their `SOUL.md` and hand-written `README.md` are left untouched.
+- **Locally-authored souls** — currently `programmer/`
+  (`full-stack-programmer`, `ui-programmer`, `code-implementer`) and
+  `devops/deploy-monitor` — are **never rewritten**. The tool only *indexes* them (so
+  they appear in `souls.json`) and regenerates their category `README.md`; their
+  `SOUL.md` and hand-written `README.md` are left untouched.
 
 In both cases it also rewrites every category `README.md` and `souls.json`. This
 master README, `IMPORT.md`, `LICENSE`, and `ATTRIBUTION.md` are maintained by hand.

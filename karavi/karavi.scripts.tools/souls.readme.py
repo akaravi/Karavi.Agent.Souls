@@ -40,7 +40,7 @@ CATEGORIES: dict[str, tuple[str, str, str, str]] = {
     "security": ("🔐", "امنیت", "ممیزی، تهدید، فیشینگ و سخت‌سازی.", "Auditing, threats, phishing, and hardening."),
     "supply-chain": ("🚚", "زنجیرهٔ تأمین", "موجودی، مسیریابی و تأمین‌کنندگان.", "Inventory, routing, and vendors."),
     "voice": ("☎️", "صدا", "تماس، پذیرش تلفنی و پیام صوتی.", "Calls, reception, and voicemail."),
-    "programmer": ("🧑‍💻", "برنامه‌نویسی", "مهندسی نرم‌افزار full-stack و UI؛ ساخت، بازبینی و تعمیر نرم‌افزار همراه با تحلیل ریشه‌ای باگ.", "Full-stack and UI engineering souls that build, review, and repair software."),
+    "programmer": ("🧑‍💻", "برنامه‌نویسی", "مهندسی نرم‌افزار: ساخت، بازبینی، تعمیر و تست کد — full-stack، UI، و پیاده‌سازی+تست.", "Software engineering souls that build, review, repair, and test code."),
 }
 ORDER = list(CATEGORIES)
 

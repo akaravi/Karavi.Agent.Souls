@@ -45,7 +45,7 @@ CATEGORY_META = {
     "security": ("🔐", "Auditing, threats, phishing, and hardening."),
     "supply-chain": ("🚚", "Inventory, routing, and vendors."),
     "voice": ("☎️", "Calls, reception, and voicemail."),
-    "programmer": ("🧑💻", "Full-stack and UI engineering souls that build, review, and repair software."),
+    "programmer": ("🧑‍💻", "Software engineering souls that build, review, repair, and test code."),
 }
 
 EMOJI_RE = re.compile(r"^[\s#]*((?:[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200d]+)\s*)")
@@ -69,7 +69,7 @@ DROP_LINE_RE = re.compile(r"(crewclaw|utm_|subscribe|badge\.svg|\.png\"|<p align
 IMPORT_TABLE = """\
 | Tool | Where the persona goes |
 |---|---|
-| **Claude Code** | `CLAUDE.md` (instructions) or `.claude/agents/<name>.md` (subagent) |
+| **Claude Code** | `CLAUDE.md` (instructions) or `.claude/agents/<name>.md` (subagent, needs frontmatter) |
 | **Codex / omp / AGENTS.md-compatible** | `AGENTS.md` |
 | **Cursor** | `.cursor/rules/<name>.mdc` or legacy `.cursorrules` |
 | **Cline / Roo Code** | `.clinerules/<name>.md` |

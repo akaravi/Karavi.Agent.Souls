@@ -41,3 +41,11 @@
   English role, and links for all 199 souls and their `SOUL.md`. It hard-fails if the
   Persian catalog's id set differs from `souls.json` (missing/extra/empty) and falls
   back to the English summary where a soul has no role.
+- Added a third locally-authored programmer soul, `souls/programmer/code-implementer`
+  (Anvil) — implementation + test discipline: smallest correct change, tests that
+  catch real regressions, run the cheapest covering checks before claiming done.
+  Library is now 200 souls across 25 categories.
+- Added `souls/devops/deploy-monitor` (Harbor) — release/deploy with a plan and
+  rollback plus production monitoring (SLOs, golden signals, alerting); deploys
+  only on explicit authorization. Aligned every per-soul Claude Code import row to
+  note the `name`/`description` frontmatter requirement. Library is now 201 souls.

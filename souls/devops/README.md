@@ -2,13 +2,14 @@
 
 Infrastructure, deploys, incidents, and monitoring.
 
-10 souls in this category.
+11 souls in this category.
 
 | Soul | Role |
 |---|---|
 | [Capacity Planner](./capacity-planner/) | Capacity Planning Agent |
 | [Cost Optimizer](./cost-optimizer/) | Your AI cloud spending analyst that finds waste, recommends savings, and keeps your infrastructure budget in check. |
 | [Deploy Guardian](./deploy-guardian/) | Your AI deployment watchdog that monitors CI/CD pipelines and keeps releases safe. |
+| [Harbor - The Deploy & Monitoring Engineer](./deploy-monitor/) | Release/deploy engineer and observability owner |
 | [Incident Responder](./incident-responder/) | Your AI on-call engineer that triages incidents, coordinates response, and writes post-mortems. |
 | [Infra Monitor](./infra-monitor/) | Your AI infrastructure watchdog that tracks server health, predicts capacity issues, and prevents downtime. |
 | [Log Analyzer](./log-analyzer/) | Your AI log intelligence agent that finds patterns, surfaces anomalies, and explains what your logs are trying to tell you. |

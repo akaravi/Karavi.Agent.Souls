@@ -1,11 +1,12 @@
-# 🧑💻 Programmer souls
+# 🧑‍💻 Programmer souls
 
-Full-stack and UI engineering souls that build, review, and repair software.
+Software engineering souls that build, review, repair, and test code.
 
-2 souls in this category.
+3 souls in this category.
 
 | Soul | Role |
 |---|---|
+| [Anvil - The Code Implementer](./code-implementer/) | Implementation and test engineer |
 | [Atlas - The Full-Stack Programmer](./full-stack-programmer/) | Full-stack software engineer and autonomous bug investigator |
 | [Prism - The UI Programmer](./ui-programmer/) | UI / frontend engineer and autonomous interface-bug investigator |
 

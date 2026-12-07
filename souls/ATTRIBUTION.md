@@ -13,19 +13,20 @@ collection, which is released under the MIT License (© 2025 OpenClaw Community)
   `openclaw` CLI step, or a `video_generate` tool (some pinned to OpenClaw
   ≥ v2026.4.5). These are **real requirements of a specific runtime**, not incidental
   text: they are listed in `souls.json` under `runtime`, shown in each soul's README
-  under **Runtime notes**, and must be adapted or configured per platform. The 14
+  under **Runtime notes**, and must be adapted or configured per platform. The 16
   affected souls are enumerated in the master [README](./README.md#portability--runtime-notes).
 - **Uniform, tool-agnostic docs.** Each soul gained a `README.md` with universal
   import steps (see [`IMPORT.md`](./IMPORT.md)); the upstream per-agent README's
   human-facing prose (Overview / Use Cases / Example Outputs / Tips) is preserved
   under a `Details` section, minus provider-specific install instructions.
-- **Two locally-authored souls.** The `programmer/` category
-  (`full-stack-programmer`, `ui-programmer`) is original to this repository — not
-  upstream — and adds an autonomous bug-investigation and root-cause discipline. It
-  is not covered by the upstream MIT notice above; see the footer of each soul's
-  README.
+- **Locally-authored souls.** The `programmer/` category
+  (`full-stack-programmer`, `ui-programmer`, `code-implementer`) and
+  `devops/deploy-monitor` are original to this repository — not upstream — and add
+  autonomous implementation/testing and deploy/observability disciplines. They are not
+  covered by the upstream MIT notice above; see the footer of each soul's README.
 - **Consistent categories and index.** The 24 upstream categories are kept as-is
-  (25 with the local `programmer/` category). `souls.json` is rebuilt from the files
+  (25 with the local `devops/deploy-monitor` joining the upstream `devops/` category).
+  `souls.json` is rebuilt from the files
   on disk so it reflects reality: the upstream `agents.json` claimed 200 agents but
   5 were model-config bundles and several README links pointed at souls with no file.
 

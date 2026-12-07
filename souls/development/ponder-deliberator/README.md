@@ -11,7 +11,7 @@
 
 | Tool | Where the persona goes |
 |---|---|
-| **Claude Code** | `CLAUDE.md` (instructions) or `.claude/agents/<name>.md` (subagent) |
+| **Claude Code** | `CLAUDE.md` (instructions) or `.claude/agents/<name>.md` (subagent, needs frontmatter) |
 | **Codex / omp / AGENTS.md-compatible** | `AGENTS.md` |
 | **Cursor** | `.cursor/rules/<name>.mdc` or legacy `.cursorrules` |
 | **Cline / Roo Code** | `.clinerules/<name>.md` |
