@@ -1,6 +1,6 @@
 # Karavi.Agent.Souls
 
-A portable, tool-agnostic library of **197 agent souls** across **24 categories** —
+A portable, tool-agnostic library of **199 agent souls** across **25 categories** —
 plain-Markdown personas you can drop into **any** software that supports agent bots
 (Claude Code, Codex/omp, Cursor, Cline, Windsurf, Copilot, Gemini CLI, Aider,
 OpenClaw, or any chat/API bot).

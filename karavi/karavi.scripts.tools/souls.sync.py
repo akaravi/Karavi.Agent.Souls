@@ -45,6 +45,7 @@ CATEGORY_META = {
     "security": ("🔐", "Auditing, threats, phishing, and hardening."),
     "supply-chain": ("🚚", "Inventory, routing, and vendors."),
     "voice": ("☎️", "Calls, reception, and voicemail."),
+    "programmer": ("🧑💻", "Full-stack and UI engineering souls that build, review, and repair software."),
 }
 
 EMOJI_RE = re.compile(r"^[\s#]*((?:[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200d]+)\s*)")
@@ -89,7 +90,7 @@ def write_text(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
-def split_title(text: str) -> tuple[str, str]:
+def split_title(text: str, trim: bool = True) -> tuple[str, str]:
     """Return (emoji, clean_title) from the first H1 of `text`."""
     for line in text.splitlines():
         m = HEADING_RE.match(line)
@@ -105,9 +106,9 @@ def split_title(text: str) -> tuple[str, str]:
                 emoji = emoji or SHORTCODES.get(sc.group(1), "")
                 raw = raw[sc.end():].strip()
             raw = re.sub(r"^(Agent:|SOUL\.md\s*[—\-])\s*", "", raw).strip()
-            if " — " in raw:
+            if trim and " — " in raw:
                 raw = raw.split(" — ", 1)[0].strip()
-            elif " - " in raw:
+            elif trim and " - " in raw:
                 left, right = raw.split(" - ", 1)
                 if len(right.strip()) >= 20:
                     raw = left.strip()
@@ -238,7 +239,25 @@ def detect_runtime(text: str) -> list[tuple[str, str]]:
             "`video_generate`",
             "expects a `video_generate` tool to produce video clips",
         ))
+    if re.search(r"karavi-(prompt|rule|folder|council|judge|7expert)|Karavi Skill", text):
+        notes.append((
+            "Karavi skill suite",
+            "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, "
+            "`karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, "
+            "bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning "
+            "procedure, otherwise report blocked",
+        ))
     return notes
+
+
+def role_from_soul(text: str) -> str:
+    m = re.search(r"^\s*role:\s*\"?([^\"]+?)\"?\s*$", text, re.M)
+    if m:
+        return m.group(1).strip()
+    m = re.search(r"\*\*Role:\*\*\s*(.+)", text)
+    if m:
+        return m.group(1).strip()
+    return ""
 
 
 def soul_readme(soul: dict, details: str) -> str:
@@ -340,15 +359,7 @@ def build(src: Path, dst: Path) -> dict:
             caps = find_section(raw_soul, {"capabilities", "responsibilities"})
             capabilities = bullets(caps) if caps else []
 
-            role = json_role_for(agents_json, cat, sid)
-            if not role:
-                rm = re.search(r"^\s*role:\s*\"?([^\"]+?)\"?\s*$", raw_soul, re.M)
-                if rm:
-                    role = rm.group(1).strip()
-            if not role:
-                rm = re.search(r"\*\*Role:\*\*\s*(.+)", raw_soul)
-                if rm:
-                    role = rm.group(1).strip()
+            role = json_role_for(agents_json, cat, sid) or role_from_soul(raw_soul)
 
             soul = {
                 "id": sid,
@@ -367,6 +378,31 @@ def build(src: Path, dst: Path) -> dict:
             write_text(dst / cat / sid / "README.md", soul_readme(soul, clean_details(src_readme)))
             index.append(soul)
             per_cat.setdefault(cat, []).append(soul)
+
+    # Locally-authored souls (not from upstream): index and document the category,
+    # but never overwrite their SOUL.md or hand-written README.md.
+    known = {(s["category"], s["id"]) for s in index}
+    for cat_dir in sorted(p for p in dst.iterdir() if p.is_dir()):
+        for soul_dir in sorted(p for p in cat_dir.iterdir() if p.is_dir()):
+            if (cat_dir.name, soul_dir.name) in known or not (soul_dir / "SOUL.md").exists():
+                continue
+            raw = read_text(soul_dir / "SOUL.md")
+            emoji, title = split_title(raw, trim=False)
+            caps = find_section(raw, {"capabilities", "responsibilities"})
+            soul = {
+                "id": soul_dir.name,
+                "name": title or soul_dir.name.replace("-", " ").title(),
+                "title": title or soul_dir.name.replace("-", " ").title(),
+                "emoji": emoji,
+                "category": cat_dir.name,
+                "role": role_from_soul(raw),
+                "summary": first_paragraph(raw),
+                "capabilities": bullets(caps) if caps else [],
+                "runtime": detect_runtime(raw),
+                "path": f"{cat_dir.name}/{soul_dir.name}/SOUL.md",
+            }
+            index.append(soul)
+            per_cat.setdefault(cat_dir.name, []).append(soul)
 
     for cat, souls in per_cat.items():
         write_text(dst / cat / "README.md", category_readme(cat, souls))

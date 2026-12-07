@@ -29,3 +29,9 @@
   README, `IMPORT.md`, `ATTRIBUTION.md`, and root README state that integrations
   must be adapted/configured per runtime, with a prompt-only path as the neutral
   option. Also hardened `normalize_soul` against punctuation left by phrase removal.
+- Added the locally-authored `souls/programmer/` category with two souls —
+  `full-stack-programmer` (Atlas) and `ui-programmer` (Prism) — both carrying the
+  autonomous bug-investigation and root-cause discipline attached by the owner,
+  adapted per role (stack-wide vs browser/UI). Extended `souls.sync.py` to index and
+  document locally-authored souls without overwriting them; library total is now 199
+  souls across 25 categories.

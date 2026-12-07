@@ -1,6 +1,6 @@
 # 🧠 Karavi Agent Souls
 
-A portable library of **197 agent "souls"** across **24 categories** — reusable
+A portable library of **199 agent "souls"** across **25 categories** — reusable
 personas you can import into **any** software that supports agent bots.
 
 A *soul* is a plain-Markdown persona file (`SOUL.md`): identity, responsibilities,
@@ -33,7 +33,7 @@ souls/
 `souls.json` is the index a program can read:
 
 ```json
-{ "total": 197, "categories": 24,
+{ "total": 199, "categories": 25,
   "souls": [ { "id": "code-reviewer", "name": "Lens - The Code Reviewer",
                "category": "development", "role": "...", "path": "development/code-reviewer/SOUL.md" } ] }
 ```
@@ -72,7 +72,7 @@ step, or a `video_generate` tool. Those are requirements of a specific runtime a
 must be mapped to your platform's equivalent (or dropped) before use.
 
 Souls that carry such references are listed in `souls.json` under the `runtime`
-field and show a **Runtime notes** section in their README. Current set (12):
+field and show a **Runtime notes** section in their README. Current set (14):
 
 | Soul | Runtime-specific reference |
 |---|---|
@@ -88,6 +88,8 @@ field and show a **Runtime notes** section in their README. Current set (12):
 | [`short-form-video`](./creative/short-form-video/) | `video_generate` |
 | [`video-ad-creator`](./creative/video-ad-creator/) | `video_generate` |
 | [`multimedia-content-pipeline`](./marketing/multimedia-content-pipeline/) | `video_generate` |
+| [`full-stack-programmer`](./programmer/full-stack-programmer/) | Karavi skill suite (required) |
+| [`ui-programmer`](./programmer/ui-programmer/) | Karavi skill suite (required) |
 
 For a fully runtime-neutral import, use the **prompt-only path** in
 [IMPORT.md](./IMPORT.md): paste `SOUL.md` as the system prompt and ignore any
@@ -123,6 +125,7 @@ integration lines you cannot satisfy.
 | [🔐 security](./security/) | 6 | Auditing, threats, phishing, and hardening. |
 | [🚚 supply-chain](./supply-chain/) | 3 | Inventory, routing, and vendors. |
 | [☎️ voice](./voice/) | 3 | Calls, reception, and voicemail. |
+| [🧑‍💻 programmer](./programmer/) | 2 | Full-stack and UI engineering souls. |
 
 Each category has its own `README.md` listing its souls.
 
@@ -136,10 +139,17 @@ The library is produced by a deterministic sync tool from the upstream collectio
 python karavi/karavi.scripts.tools/souls.sync.py
 ```
 
-It rewrites every `<category>/<soul>/{SOUL.md,README.md}`, the per-category
-`README.md`, and `souls.json`. `SOUL.md` is upstream content with the
-"powered by OpenClaw" coupling removed so it stays runtime-neutral; this master
-README, `IMPORT.md`, `LICENSE`, and `ATTRIBUTION.md` are maintained by hand.
+It behaves differently for the two kinds of soul:
+
+- **Upstream souls** — it rewrites each `<category>/<soul>/SOUL.md` (upstream content
+  with the "powered by OpenClaw" coupling removed) and that soul's `README.md`.
+- **Locally-authored souls** — currently the `programmer/` category
+  (`full-stack-programmer`, `ui-programmer`) — are **never rewritten**. The tool only
+  *indexes* them (so they appear in `souls.json`) and regenerates their category
+  `README.md`; their `SOUL.md` and hand-written `README.md` are left untouched.
+
+In both cases it also rewrites every category `README.md` and `souls.json`. This
+master README, `IMPORT.md`, `LICENSE`, and `ATTRIBUTION.md` are maintained by hand.
 
 ---
 

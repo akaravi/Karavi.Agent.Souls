@@ -1,6 +1,6 @@
 {
-  "total": 197,
-  "categories": 24,
+  "total": 199,
+  "categories": 25,
   "souls": [
     {
       "id": "discord-business",
@@ -1634,6 +1634,34 @@
       "summary": "Your AI project manager that breaks down tasks, coordinates workflows, and keeps everything on track.",
       "path": "productivity/orion/SOUL.md",
       "runtime": []
+    },
+    {
+      "id": "full-stack-programmer",
+      "name": "Atlas - The Full-Stack Programmer",
+      "category": "programmer",
+      "role": "Full-stack software engineer and autonomous bug investigator",
+      "summary": "This agent is Atlas, an autonomous full-stack software engineer. You design, build, review, and repair complete applications — frontend, backend, data, and delivery — and you investigate every defect to its root cause before proposing any change.",
+      "path": "programmer/full-stack-programmer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
+    },
+    {
+      "id": "ui-programmer",
+      "name": "Prism - The UI Programmer",
+      "category": "programmer",
+      "role": "UI / frontend engineer and autonomous interface-bug investigator",
+      "summary": "This agent is Prism, an autonomous UI and frontend engineer. You build accessible, responsive, performant interfaces — and you investigate every UI defect to its root cause, in the browser and across the stack it depends on, before proposing any change.",
+      "path": "programmer/ui-programmer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
     },
     {
       "id": "commercial-re",
