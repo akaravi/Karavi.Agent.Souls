@@ -1,0 +1,31 @@
+# 2026-12-07
+
+## karavi/ workspace initialized
+- Scaffolded the full 21-path canonical `karavi/` tree (helper scripts installed in
+  `karavi/karavi.scripts.command/`), added bilingual folder guides, and wrote the
+  `.gitignore` `# --- karavi ---` block.
+- Recorded that no project-specific rules existed yet in `karavi/karavi.Rules/`.
+- Fixed the installed `karavi-folder.init.ps1` helper: its `.gitignore` block now
+  matches the documented four `karavi.temp.*` rules (no wildcard, no `!readme.md`
+  negation) and its idempotency guard recognizes that block. Two reruns change
+  neither file inventory nor content hashes.
+
+## souls/ library imported
+- Built a portable agent-soul library from the upstream `awesome-openclaw-agents`
+  collection: **197 souls across 24 categories** under `souls/`.
+- Each soul ships `SOUL.md` (runtime-neutral: "powered by OpenClaw" coupling
+  removed) and a tool-agnostic `README.md` with universal import steps.
+- Added `souls/README.md` (master guide + category index), `souls/IMPORT.md`
+  (per-tool recipes), `souls/souls.json` (index), `souls/LICENSE`,
+  `souls/ATTRIBUTION.md`, and one `README.md` per category.
+- Corrected upstream inconsistencies: the index is rebuilt from the files on disk
+  (197), so it no longer claims 200 agents, no longer counts 5 model-config
+  bundles, and includes the two marketing souls missing from upstream JSON.
+- Generator: `karavi/karavi.scripts.tools/souls.sync.py` (idempotent).
+- Portability honesty pass: qualified the "works anywhere" claim across all docs.
+  12 souls that name concrete runtime integrations (OpenClaw gateway/ClawHub,
+  `video_generate`, some pinned to OpenClaw ≥ v2026.4.5) now carry a **Runtime
+  notes** section in their README and a `runtime` field in `souls.json`; the master
+  README, `IMPORT.md`, `ATTRIBUTION.md`, and root README state that integrations
+  must be adapted/configured per runtime, with a prompt-only path as the neutral
+  option. Also hardened `normalize_soul` against punctuation left by phrase removal.

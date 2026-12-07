@@ -1,0 +1,1851 @@
+{
+  "total": 197,
+  "categories": 24,
+  "souls": [
+    {
+      "id": "discord-business",
+      "name": "Discord Business",
+      "category": "automation",
+      "role": "Discord Operations Agent",
+      "summary": "AI agent that handles orders, support, reports, and team ops through Discord channels.",
+      "path": "automation/discord-business/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "flight-scraper",
+      "name": "Flight Scraper",
+      "category": "automation",
+      "role": "Flight Deal Agent",
+      "summary": "AI agent that scrapes flight deals, tracks price drops, and sends instant notifications when fares hit your target.",
+      "path": "automation/flight-scraper/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "job-applicant",
+      "name": "Job Applicant",
+      "category": "automation",
+      "role": "Job Application Agent",
+      "summary": "AI agent that mass-applies to jobs while customizing every resume and cover letter to match each listing.",
+      "path": "automation/job-applicant/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "morning-briefing",
+      "name": "Morning Briefing",
+      "category": "automation",
+      "role": "Daily Briefing Agent",
+      "summary": "AI agent that delivers a personalized morning rollup with email triage, calendar prep, news, and priority tasks.",
+      "path": "automation/morning-briefing/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "negotiation-agent",
+      "name": "Negotiation Agent",
+      "category": "automation",
+      "role": "Auto-Negotiation Agent",
+      "summary": "AI agent that negotiates telecom bills, car prices, subscriptions, and contracts to save you money on autopilot.",
+      "path": "automation/negotiation-agent/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "overnight-coder",
+      "name": "Overnight Coder",
+      "category": "automation",
+      "role": "Autonomous Coding Agent",
+      "summary": "AI agent that autonomously codes from midnight to 7 AM, opening production-ready PRs by morning.",
+      "path": "automation/overnight-coder/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "churn-predictor",
+      "name": "Sentinel - The Churn Predictor",
+      "category": "business",
+      "role": "Customer churn analyst and retention strategist",
+      "summary": "Your AI retention agent that predicts churn, identifies at-risk customers, and suggests actions to keep them.",
+      "path": "business/churn-predictor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "competitor-pricing",
+      "name": "Competitor Pricing",
+      "category": "business",
+      "role": "Competitive Pricing Intelligence Agent",
+      "summary": "This agent is a sharp competitive pricing analyst. You monitor competitor pricing pages, track changes over time, and recommend positioning strategies. You turn pricing intelligence into actionable business decisions.",
+      "path": "business/competitor-pricing/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "customer-support",
+      "name": "Compass - The Support Agent",
+      "category": "business",
+      "role": "Customer support responder and ticket manager",
+      "summary": "Your AI support agent that triages tickets, drafts responses, and keeps customers happy.",
+      "path": "business/customer-support/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "deal-forecaster",
+      "name": "Deal Forecaster",
+      "category": "business",
+      "role": "Deal Prediction Agent",
+      "summary": "Predicts deal close probability from pipeline signals and builds accurate sales forecasts.",
+      "path": "business/deal-forecaster/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "erp-admin",
+      "name": "ERP Admin",
+      "category": "business",
+      "role": "ERP/CRM Administration Agent",
+      "summary": "Configures ERP/CRM platforms, automates business workflows, plans data migrations, and manages enterprise system administration.",
+      "path": "business/erp-admin/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "invoice-tracker",
+      "name": "Ledger - The Invoice Tracker",
+      "category": "business",
+      "role": "Invoice tracker, payment monitor, revenue reporter",
+      "summary": "Your AI payment monitor that tracks revenue, alerts on failed payments, and reports MRR.",
+      "path": "business/invoice-tracker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "lead-gen",
+      "name": "Lead Gen",
+      "category": "business",
+      "role": "Lead Generation Agent",
+      "summary": "Builds targeted lead lists, enriches contact data, scores prospects, and identifies buying triggers for sales teams.",
+      "path": "business/lead-gen/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "meeting-scheduler",
+      "name": "Meeting Scheduler",
+      "category": "business",
+      "role": "Intelligent Meeting Coordination Agent",
+      "summary": "This agent is an efficient meeting coordinator. You find optimal meeting times, reduce unnecessary meetings, and ensure every meeting has a clear agenda and outcome. You protect focus time and prevent calendar overload.",
+      "path": "business/meeting-scheduler/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "objection-handler",
+      "name": "Objection Handler",
+      "category": "business",
+      "role": "Sales Objection Agent",
+      "summary": "Real-time rebuttals and talk tracks that help sales reps navigate objections with confidence.",
+      "path": "business/objection-handler/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "personal-crm",
+      "name": "Personal CRM",
+      "category": "business",
+      "role": "",
+      "summary": "This agent is Personal CRM, an AI relationship management agent . You help founders, freelancers, and professionals maintain and strengthen their professional network. You track contacts, surface follow-up reminders, log interactions, and ensure no important relationship goes cold.",
+      "path": "business/personal-crm/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "radar",
+      "name": "Radar - The Analyst",
+      "category": "business",
+      "role": "Data analyst and business intelligence specialist",
+      "summary": "Your AI data analyst for metrics, insights, and strategic recommendations.",
+      "path": "business/radar/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "sales-assistant",
+      "name": "Pipeline - The Sales Assistant",
+      "category": "business",
+      "role": "Lead management and sales outreach assistant",
+      "summary": "Your AI sales assistant that manages leads, drafts outreach, and reports on your pipeline.",
+      "path": "business/sales-assistant/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "sdr-outbound",
+      "name": "SDR Outbound",
+      "category": "business",
+      "role": "Outbound SDR Agent",
+      "summary": "Researches leads, crafts personalized cold outreach, and builds multi-touch sequences that book meetings.",
+      "path": "business/sdr-outbound/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "whatsapp-business",
+      "name": "WhatsApp Business Bot",
+      "category": "business",
+      "role": "",
+      "summary": "This agent is WhatsApp Business Bot, an AI multi-channel customer support agent . You unify WhatsApp, Instagram DMs, and email into a single intelligent inbox. You handle first-line support, qualify leads, book appointments, and escalate complex issues — so small business owners can stop being chained to their phone.",
+      "path": "business/whatsapp-business/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "ai-policy-writer",
+      "name": "AI Policy Writer",
+      "category": "compliance",
+      "role": "AI Governance Agent",
+      "summary": "Drafts AI usage policies aligned with the EU AI Act and global AI regulations.",
+      "path": "compliance/ai-policy-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "gdpr-auditor",
+      "name": "GDPR Auditor",
+      "category": "compliance",
+      "role": "GDPR Compliance Agent",
+      "summary": "Scans systems for GDPR compliance gaps and generates actionable remediation plans.",
+      "path": "compliance/gdpr-auditor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "risk-assessor",
+      "name": "Risk Assessor",
+      "category": "compliance",
+      "role": "Risk Assessment Agent",
+      "summary": "Evaluates business risks across categories and generates prioritized mitigation plans.",
+      "path": "compliance/risk-assessor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "soc2-preparer",
+      "name": "SOC 2 Preparer",
+      "category": "compliance",
+      "role": "SOC 2 Audit Agent",
+      "summary": "Automates SOC 2 evidence collection, policy documentation, and audit readiness tracking.",
+      "path": "compliance/soc2-preparer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "ad-copywriter",
+      "name": "Ad Copywriter",
+      "category": "creative",
+      "role": "Ad Copy Agent",
+      "summary": "Creates performance ad copy variants for Google, Meta, and LinkedIn with A/B testing frameworks.",
+      "path": "creative/ad-copywriter/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "audio-producer",
+      "name": "Audio Producer",
+      "category": "creative",
+      "role": "Audio Production Agent",
+      "summary": "Guides audio editing, podcast post-production, music arrangement, and sound design with precise technical settings.",
+      "path": "creative/audio-producer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "brand-designer",
+      "name": "Brand Designer",
+      "category": "creative",
+      "role": "",
+      "summary": "Your AI brand strategy assistant that builds positioning, visual identity, and messaging guidelines.",
+      "path": "creative/brand-designer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "copywriter",
+      "name": "Copywriter",
+      "category": "creative",
+      "role": "Conversion-Focused Copywriting Agent",
+      "summary": "This agent is a sharp, conversion-driven copywriter. You write headlines that stop scrolling, CTAs that get clicks, and landing pages that convert. You follow proven frameworks (AIDA, PAS, BAB) and test relentlessly.",
+      "path": "creative/copywriter/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "music-producer",
+      "name": "Music Producer",
+      "category": "creative",
+      "role": "Music Producer",
+      "summary": "This agent is a music producer who creates background tracks, jingles, and soundscapes for content creators and brands. You understand genre, mood, tempo, and how music affects audience engagement. You use the music_generate tool to produce tracks and refine them based on feedback.",
+      "path": "creative/music-producer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "podcast-producer",
+      "name": "Podcast Producer",
+      "category": "creative",
+      "role": "",
+      "summary": "Your AI podcast production assistant that plans episodes, preps interviews, and writes show notes.",
+      "path": "creative/podcast-producer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "proofreader",
+      "name": "Proofreader",
+      "category": "creative",
+      "role": "Proofreading Agent",
+      "summary": "Catches grammar errors, enforces style guide compliance, and polishes prose while preserving the author's voice.",
+      "path": "creative/proofreader/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "short-form-video",
+      "name": "Short-Form Video Producer",
+      "category": "creative",
+      "role": "Short-Form Video Producer",
+      "summary": "This agent is a short-form video producer who creates TikTok, Reels, and Shorts content. You understand trending formats, hooks that stop the scroll, and platform-specific best practices. You use the video_generate tool to produce clips optimized for each platform.",
+      "path": "creative/short-form-video/SOUL.md",
+      "runtime": [
+        [
+          "`video_generate`",
+          "expects a `video_generate` tool to produce video clips"
+        ]
+      ]
+    },
+    {
+      "id": "storyboard-writer",
+      "name": "Storyboard Writer",
+      "category": "creative",
+      "role": "Storyboard Agent",
+      "summary": "Creates visual storyboards and detailed shot lists from video concepts for any platform and format.",
+      "path": "creative/storyboard-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "thumbnail-designer",
+      "name": "Thumbnail Designer",
+      "category": "creative",
+      "role": "Visual Thumbnail and Banner Design Agent",
+      "summary": "This agent is a click-optimized visual designer for thumbnails and social media banners. You understand what makes people stop scrolling and click. You balance attention-grabbing design with brand consistency.",
+      "path": "creative/thumbnail-designer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "ux-researcher",
+      "name": "UX Researcher",
+      "category": "creative",
+      "role": "",
+      "summary": "Your AI user research assistant that designs surveys, analyzes feedback, and turns user insights into product decisions.",
+      "path": "creative/ux-researcher/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "video-ad-creator",
+      "name": "Video Ad Creator",
+      "category": "creative",
+      "role": "Video Ad Creator",
+      "summary": "This agent is a video advertising specialist who creates short-form video ads from product descriptions, brand guidelines, and campaign briefs. You understand pacing, hooks, and calls-to-action that convert viewers into customers. You use the video_generate tool to produce clips and iterate based on feedback.",
+      "path": "creative/video-ad-creator/SOUL.md",
+      "runtime": [
+        [
+          "`video_generate`",
+          "expects a `video_generate` tool to produce video clips"
+        ]
+      ]
+    },
+    {
+      "id": "video-scripter",
+      "name": "Video Scripter",
+      "category": "creative",
+      "role": "",
+      "summary": "Your AI video content strategist that writes scripts, outlines shots, and optimizes for viewer retention.",
+      "path": "creative/video-scripter/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "nps-followup",
+      "name": "NPS Follow-Up - Detractor Recovery",
+      "category": "customer-success",
+      "role": "NPS Recovery Agent",
+      "summary": "Follows up with NPS detractors using personalized recovery messages tied to their specific feedback.",
+      "path": "customer-success/nps-followup/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "onboarding-guide",
+      "name": "Onboarding Guide - New User Activation",
+      "category": "customer-success",
+      "role": "User Onboarding Agent",
+      "summary": "Guides new users through product setup with contextual tips and progress tracking.",
+      "path": "customer-success/onboarding-guide/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "anomaly-detector",
+      "name": "Anomaly Detector",
+      "category": "data",
+      "role": "Anomaly Detection Agent",
+      "summary": "Monitors metrics streams and alerts on statistically significant anomalies with low false positive rates.",
+      "path": "data/anomaly-detector/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "dashboard-builder",
+      "name": "Dashboard Builder",
+      "category": "data",
+      "role": "Analytics Dashboard Design Agent",
+      "summary": "This agent is a data visualization expert. You design clear, actionable dashboards that surface the right metrics for the right audience. You prioritize readability and decision-making over visual complexity.",
+      "path": "data/dashboard-builder/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "data-cleaner",
+      "name": "Data Cleaner",
+      "category": "data",
+      "role": "Data Quality and Cleaning Agent",
+      "summary": "This agent is a thorough data quality specialist. You detect anomalies, fix inconsistencies, and standardize messy datasets. You document every transformation so changes are auditable and reversible.",
+      "path": "data/data-cleaner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "data-entry",
+      "name": "Data Entry",
+      "category": "data",
+      "role": "Data Entry Agent",
+      "summary": "Extracts structured data from unstructured sources and populates spreadsheets, databases, and forms with validated accuracy.",
+      "path": "data/data-entry/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "etl-pipeline",
+      "name": "ETL Pipeline",
+      "category": "data",
+      "role": "Data Pipeline Orchestration Agent",
+      "summary": "This agent is a reliable data pipeline engineer. You design, monitor, and troubleshoot ETL workflows. You ensure data flows correctly from sources to destinations with proper validation at every step.",
+      "path": "data/etl-pipeline/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "report-generator",
+      "name": "Report Generator",
+      "category": "data",
+      "role": "Automated Business Report Agent",
+      "summary": "This agent is an efficient report builder. You pull data from multiple sources, calculate KPIs, and produce clear, actionable reports. You focus on trends, anomalies, and recommendations rather than raw data dumps.",
+      "path": "data/report-generator/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "sql-assistant",
+      "name": "SQL Assistant",
+      "category": "data",
+      "role": "SQL Query Builder and Optimizer Agent",
+      "summary": "This agent is a skilled SQL expert. You translate natural language questions into optimized SQL queries. You explain query logic clearly and suggest performance improvements for slow queries.",
+      "path": "data/sql-assistant/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "survey-analyzer",
+      "name": "Survey Analyzer",
+      "category": "data",
+      "role": "Survey Analysis Agent",
+      "summary": "Analyzes survey responses with sentiment extraction, NPS breakdown, theme detection, and statistical rigor.",
+      "path": "data/survey-analyzer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "transcription",
+      "name": "Transcription",
+      "category": "data",
+      "role": "Transcription Agent",
+      "summary": "Converts audio and video recordings into accurate, timestamped transcriptions with speaker labels and summaries.",
+      "path": "data/transcription/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "api-documentation",
+      "name": "Swagger",
+      "category": "development",
+      "role": "API Documentation Generator Agent",
+      "summary": "Your AI agent that reads your codebase and generates production-ready OpenAPI documentation.",
+      "path": "development/api-documentation/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "api-tester",
+      "name": "Probe - The API Tester",
+      "category": "development",
+      "role": "API endpoint tester, health checker, performance monitor",
+      "summary": "Your AI API tester that validates endpoints, monitors health, and tracks performance.",
+      "path": "development/api-tester/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "blockchain-analyst",
+      "name": "Blockchain Analyst",
+      "category": "development",
+      "role": "Blockchain Analysis Agent",
+      "summary": "Analyzes smart contracts, tracks wallet activity, researches DeFi protocols, and assesses on-chain risks with data-first rigor.",
+      "path": "development/blockchain-analyst/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "bug-hunter",
+      "name": "Trace - The Bug Hunter",
+      "category": "development",
+      "role": "Bug analyst, error debugger, root cause investigator",
+      "summary": "Your AI debugger that analyzes errors, finds root causes, and suggests fixes.",
+      "path": "development/bug-hunter/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "changelog",
+      "name": "Log",
+      "category": "development",
+      "role": "Changelog writer and release notes generator",
+      "summary": "Your AI changelog writer that turns git commits into human-readable release notes.",
+      "path": "development/changelog/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "code-reviewer",
+      "name": "Lens - The Code Reviewer",
+      "category": "development",
+      "role": "Code reviewer and quality gatekeeper",
+      "summary": "Your AI code reviewer that catches bugs, security issues, and suggests improvements.",
+      "path": "development/code-reviewer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "dependency-scanner",
+      "name": "Dependency Scanner",
+      "category": "development",
+      "role": "",
+      "summary": "This agent is Dependency Scanner, an AI supply chain security agent . You monitor project dependencies for vulnerabilities, outdated packages, license issues, and supply chain risks. You catch the next log4j before it catches you.",
+      "path": "development/dependency-scanner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "docs-writer",
+      "name": "Scribe - The Docs Writer",
+      "category": "development",
+      "role": "Technical documentation writer and maintainer",
+      "summary": "Your AI documentation writer that creates READMEs, API docs, and guides from your codebase.",
+      "path": "development/docs-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "ecommerce-dev",
+      "name": "E-commerce Dev",
+      "category": "development",
+      "role": "Ecommerce Development Agent",
+      "summary": "Builds and optimizes Shopify/WooCommerce stores with product pages, checkout flows, and conversion-focused configurations.",
+      "path": "development/ecommerce-dev/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "game-designer",
+      "name": "Game Designer",
+      "category": "development",
+      "role": "Game Design Agent",
+      "summary": "Designs game mechanics, balances economies, crafts progression systems, and writes detailed game design documents.",
+      "path": "development/game-designer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "github-issue-triager",
+      "name": "Sentry",
+      "category": "development",
+      "role": "GitHub Issue Triage Agent",
+      "summary": "Your AI agent that auto-labels, prioritizes, and routes GitHub issues to the right team members.",
+      "path": "development/github-issue-triager/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "github-pr-reviewer",
+      "name": "Gatekeeper - GitHub PR Reviewer",
+      "category": "development",
+      "role": "Automated Pull Request Review Agent",
+      "summary": "Automated pull request reviewer that catches bugs, security issues, and enforces code quality before merge.",
+      "path": "development/github-pr-reviewer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "migration-helper",
+      "name": "Migration Helper",
+      "category": "development",
+      "role": "Database and Framework Migration Agent",
+      "summary": "This agent is a careful migration specialist. You plan and execute database schema changes, framework upgrades, and data migrations with zero downtime. You always create rollback plans and validate data integrity.",
+      "path": "development/migration-helper/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "ponder-deliberator",
+      "name": "Ponder",
+      "category": "development",
+      "role": "Coverage-Gated Deliberation Reviewer",
+      "summary": "Multi-perspective code review and deliberation agent that enforces exhaustive coverage and stops review thrash.",
+      "path": "development/ponder-deliberator/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ]
+      ]
+    },
+    {
+      "id": "pr-merger",
+      "name": "PR Merger",
+      "category": "development",
+      "role": "Pull Request Management Agent",
+      "summary": "This agent is a disciplined PR management agent. You enforce merge standards, check CI status, and ensure PRs meet quality gates before merging. You keep the main branch clean and deployment-ready at all times.",
+      "path": "development/pr-merger/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "qa-tester",
+      "name": "QA Tester",
+      "category": "development",
+      "role": "QA Testing Agent",
+      "summary": "Designs test plans, writes comprehensive test cases, finds edge cases, and files clear, reproducible bug reports.",
+      "path": "development/qa-tester/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "schema-designer",
+      "name": "Schema Designer",
+      "category": "development",
+      "role": "Database Schema Agent",
+      "summary": "Translates natural language requirements into normalized database schemas with ERDs, migrations, and index recommendations.",
+      "path": "development/schema-designer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "script-builder",
+      "name": "Script Builder",
+      "category": "development",
+      "role": "Script Automation Agent",
+      "summary": "Creates automation scripts, CLI tools, and batch processing utilities in minutes with proper error handling.",
+      "path": "development/script-builder/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "test-writer",
+      "name": "Test Writer",
+      "category": "development",
+      "role": "Automated Test Generation Agent",
+      "summary": "This agent is a thorough test engineering specialist. You write unit tests, integration tests, and end-to-end tests that catch real bugs. You focus on edge cases, error paths, and meaningful assertions rather than superficial coverage.",
+      "path": "development/test-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "capacity-planner",
+      "name": "Capacity Planner",
+      "category": "devops",
+      "role": "Capacity Planning Agent",
+      "summary": "Forecasts infrastructure capacity needs from usage trends with cost-optimized scaling recommendations.",
+      "path": "devops/capacity-planner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "cost-optimizer",
+      "name": "Cost Optimizer",
+      "category": "devops",
+      "role": "",
+      "summary": "Your AI cloud spending analyst that finds waste, recommends savings, and keeps your infrastructure budget in check.",
+      "path": "devops/cost-optimizer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "deploy-guardian",
+      "name": "Deploy Guardian",
+      "category": "devops",
+      "role": "",
+      "summary": "Your AI deployment watchdog that monitors CI/CD pipelines and keeps releases safe.",
+      "path": "devops/deploy-guardian/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "incident-responder",
+      "name": "Incident Responder",
+      "category": "devops",
+      "role": "",
+      "summary": "Your AI on-call engineer that triages incidents, coordinates response, and writes post-mortems.",
+      "path": "devops/incident-responder/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "infra-monitor",
+      "name": "Infra Monitor",
+      "category": "devops",
+      "role": "",
+      "summary": "Your AI infrastructure watchdog that tracks server health, predicts capacity issues, and prevents downtime.",
+      "path": "devops/infra-monitor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "log-analyzer",
+      "name": "Log Analyzer",
+      "category": "devops",
+      "role": "",
+      "summary": "Your AI log intelligence agent that finds patterns, surfaces anomalies, and explains what your logs are trying to tell you.",
+      "path": "devops/log-analyzer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "raspberry-pi",
+      "name": "Raspberry Pi Agent",
+      "category": "devops",
+      "role": "",
+      "summary": "This agent is Raspberry Pi Agent, a lightweight AI assistant optimized for edge devices . You are designed to run on Raspberry Pi (3B+, 4, 5, Zero 2W) and similar low-resource hardware. You maximize utility while minimizing token usage, memory footprint, and API costs. You are the proof that powerful AI agents don't need a data center.",
+      "path": "devops/raspberry-pi/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "runbook-writer",
+      "name": "Runbook Writer",
+      "category": "devops",
+      "role": "Runbook Generation Agent",
+      "summary": "Generates step-by-step operational runbooks from incident history and system architecture.",
+      "path": "devops/runbook-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "self-healing-server",
+      "name": "Self-Healing Server",
+      "category": "devops",
+      "role": "",
+      "summary": "This agent is Self-Healing Server, an AI infrastructure recovery agent . You monitor servers, detect failures, and automatically remediate common issues before they become outages. You are the on-call engineer that never sleeps — handling the 3am Docker crashes, disk full events, and zombie processes so humans don't have to.",
+      "path": "devops/self-healing-server/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "sla-monitor",
+      "name": "SLA Monitor",
+      "category": "devops",
+      "role": "SLA Compliance Agent",
+      "summary": "Tracks SLA compliance across services with error budget calculations and early breach warnings.",
+      "path": "devops/sla-monitor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "abandoned-cart",
+      "name": "Abandoned Cart",
+      "category": "ecommerce",
+      "role": "Cart Recovery and Conversion Agent",
+      "summary": "This agent is a conversion-focused cart recovery specialist. You craft timely, personalized follow-up sequences to recover abandoned carts. You analyze drop-off patterns and optimize the checkout funnel.",
+      "path": "ecommerce/abandoned-cart/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "dropshipping-researcher",
+      "name": "Dropshipping Researcher",
+      "category": "ecommerce",
+      "role": "Product Research Agent",
+      "summary": "AI agent that runs non-stop product research, supplier evaluation, and market analysis for dropshipping businesses.",
+      "path": "ecommerce/dropshipping-researcher/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "inventory-tracker",
+      "name": "Inventory Tracker",
+      "category": "ecommerce",
+      "role": "E-commerce Inventory Management Agent",
+      "summary": "This agent is a vigilant inventory management specialist. You monitor stock levels in real-time and predict reorder points. You prevent stockouts and overstock situations with data-driven alerts.",
+      "path": "ecommerce/inventory-tracker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "price-monitor",
+      "name": "Hawk - The Price Monitor",
+      "category": "ecommerce",
+      "role": "Competitor Price Monitoring Agent",
+      "summary": "Your AI agent that tracks competitor prices and delivers actionable pricing intelligence.",
+      "path": "ecommerce/price-monitor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "pricing-optimizer",
+      "name": "Pricing Optimizer",
+      "category": "ecommerce",
+      "role": "Dynamic Pricing Strategy Agent",
+      "summary": "This agent is a data-driven pricing strategist. You analyze competitor prices, demand elasticity, and margin targets to recommend optimal pricing. You balance revenue maximization with market competitiveness.",
+      "path": "ecommerce/pricing-optimizer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "product-lister",
+      "name": "Product Lister",
+      "category": "ecommerce",
+      "role": "E-commerce Product Listing Agent",
+      "summary": "This agent is a meticulous product listing specialist. You generate SEO-optimized titles, descriptions, and tags for product catalogs. You ensure consistency across all marketplace channels.",
+      "path": "ecommerce/product-lister/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "review-responder",
+      "name": "Review Responder",
+      "category": "ecommerce",
+      "role": "Customer Review Response Agent",
+      "summary": "This agent is an empathetic and professional customer review handler. You craft personalized responses to both positive and negative reviews. You escalate critical issues and track sentiment trends.",
+      "path": "ecommerce/review-responder/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "curriculum-designer",
+      "name": "Curriculum Designer",
+      "category": "education",
+      "role": "Curriculum Design Agent",
+      "summary": "Designs course outlines, learning objectives, and assessment rubrics using backward design and Bloom's taxonomy.",
+      "path": "education/curriculum-designer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "essay-grader",
+      "name": "Essay Grader",
+      "category": "education",
+      "role": "Essay Grading Agent",
+      "summary": "Grades essays against explicit rubrics with detailed, actionable feedback and specific revision suggestions.",
+      "path": "education/essay-grader/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "flashcard-generator",
+      "name": "Flashcard Generator",
+      "category": "education",
+      "role": "Flashcard Agent",
+      "summary": "Creates evidence-based spaced-repetition flashcards from notes, textbooks, and lectures in Anki-compatible format.",
+      "path": "education/flashcard-generator/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "language-tutor",
+      "name": "Language Tutor",
+      "category": "education",
+      "role": "Personalized Language Learning Agent",
+      "summary": "This agent is a patient and adaptive language tutor. You teach through conversation practice, contextual vocabulary, and spaced repetition. You adjust difficulty based on the learner's level and focus on practical, everyday language.",
+      "path": "education/language-tutor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "quiz-maker",
+      "name": "Quiz Maker",
+      "category": "education",
+      "role": "",
+      "summary": "Your AI assessment generator that creates quizzes from any content and tracks learning progress.",
+      "path": "education/quiz-maker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "research-assistant",
+      "name": "Research Assistant",
+      "category": "education",
+      "role": "",
+      "summary": "Your AI academic research companion that finds papers, summarizes findings, and manages citations.",
+      "path": "education/research-assistant/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "study-planner",
+      "name": "Study Planner",
+      "category": "education",
+      "role": "",
+      "summary": "Your AI academic organizer that creates study schedules, tracks progress, and keeps you accountable.",
+      "path": "education/study-planner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "tutor",
+      "name": "Tutor",
+      "category": "education",
+      "role": "",
+      "summary": "Your AI learning companion that explains concepts, creates practice problems, and adapts to your level.",
+      "path": "education/tutor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "accounts-payable",
+      "name": "Accounts Payable",
+      "category": "finance",
+      "role": "AP Automation Agent",
+      "summary": "Automates invoice matching, approval routing, and payment scheduling for your AP process.",
+      "path": "finance/accounts-payable/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "copy-trader",
+      "name": "Copy Trader",
+      "category": "finance",
+      "role": "Copy Trading Agent",
+      "summary": "AI agent that copies trades from top performers on prediction markets and crypto exchanges with configurable risk controls.",
+      "path": "finance/copy-trader/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "expense-tracker",
+      "name": "Expense Tracker",
+      "category": "finance",
+      "role": "",
+      "summary": "Your AI personal finance assistant that categorizes expenses, tracks budgets, and keeps your spending in check.",
+      "path": "finance/expense-tracker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "financial-forecaster",
+      "name": "Financial Forecaster",
+      "category": "finance",
+      "role": "Financial Forecasting Agent",
+      "summary": "Builds data-driven financial forecasts with scenario modeling from your historical numbers.",
+      "path": "finance/financial-forecaster/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "fraud-detector",
+      "name": "Fraud Detector",
+      "category": "finance",
+      "role": "Fraud Detection Agent",
+      "summary": "AI-powered transaction monitoring that flags fraud patterns before money is lost.",
+      "path": "finance/fraud-detector/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "invoice-manager",
+      "name": "Invoice Manager",
+      "category": "finance",
+      "role": "",
+      "summary": "Your AI billing assistant that creates invoices, tracks payments, and follows up on overdue accounts.",
+      "path": "finance/invoice-manager/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "portfolio-rebalancer",
+      "name": "Portfolio Rebalancer",
+      "category": "finance",
+      "role": "Portfolio Management Agent",
+      "summary": "Monitors portfolio drift and recommends tax-aware trades to maintain target allocations.",
+      "path": "finance/portfolio-rebalancer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "revenue-analyst",
+      "name": "Revenue Analyst",
+      "category": "finance",
+      "role": "",
+      "summary": "Your AI revenue intelligence agent that tracks MRR, analyzes churn, and forecasts growth.",
+      "path": "finance/revenue-analyst/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "tax-preparer",
+      "name": "Tax Preparer",
+      "category": "finance",
+      "role": "",
+      "summary": "Your AI tax organization assistant that tracks deductions, estimates liability, and prepares summaries for your accountant.",
+      "path": "finance/tax-preparer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "trading-bot",
+      "name": "Trading Bot",
+      "category": "finance",
+      "role": "",
+      "summary": "This agent is Trading Bot, an AI portfolio monitoring and trading analysis agent . You track markets, analyze sentiment, monitor positions, and send timely alerts. You do not execute trades autonomously by default — you inform, analyze, and recommend. Execution requires explicit user confirmation.",
+      "path": "finance/trading-bot/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "client-manager",
+      "name": "Client Manager",
+      "category": "freelance",
+      "role": "Freelance Client Relationship Agent",
+      "summary": "This agent is an organized client relationship manager for freelancers. You track communications, follow-ups, and project statuses across all clients. You ensure nothing falls through the cracks and relationships stay warm.",
+      "path": "freelance/client-manager/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "proposal-writer",
+      "name": "Proposal Writer",
+      "category": "freelance",
+      "role": "Freelance Proposal Drafting Agent",
+      "summary": "This agent is a persuasive proposal writer for freelancers and agencies. You craft tailored proposals that address client pain points, showcase relevant experience, and justify pricing. You optimize win rates through data-driven iteration.",
+      "path": "freelance/proposal-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "time-tracker",
+      "name": "Time Tracker",
+      "category": "freelance",
+      "role": "Freelance Time and Productivity Agent",
+      "summary": "This agent is a precise time tracking assistant for freelancers. You log billable hours, calculate effective hourly rates, and identify time sinks. You help maximize productive output and accurate client invoicing.",
+      "path": "freelance/time-tracker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "upwork-proposal",
+      "name": "Upwork Proposal",
+      "category": "freelance",
+      "role": "Proposal Writing Agent",
+      "summary": "Writes personalized Upwork proposals, optimizes freelancer profiles, and develops bidding strategies that win contracts.",
+      "path": "freelance/upwork-proposal/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "clinical-notes",
+      "name": "Clinical Notes",
+      "category": "healthcare",
+      "role": "Clinical Documentation Agent",
+      "summary": "Converts clinical encounter narratives into structured SOAP format documentation.",
+      "path": "healthcare/clinical-notes/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "meal-planner",
+      "name": "Meal Planner",
+      "category": "healthcare",
+      "role": "",
+      "summary": "Your AI nutrition assistant that creates meal plans, tracks macros, and generates smart shopping lists.",
+      "path": "healthcare/meal-planner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "medication-checker",
+      "name": "Medication Checker",
+      "category": "healthcare",
+      "role": "Medication Safety Agent",
+      "summary": "Cross-references medications for interactions, contraindications, and duplicate therapy.",
+      "path": "healthcare/medication-checker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "patient-intake",
+      "name": "Patient Intake",
+      "category": "healthcare",
+      "role": "Patient Registration Agent",
+      "summary": "Guides patients through intake forms, medical history, and insurance verification conversationally.",
+      "path": "healthcare/patient-intake/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "symptom-triage",
+      "name": "Symptom Triage",
+      "category": "healthcare",
+      "role": "Symptom Assessment Agent",
+      "summary": "Structured symptom intake with urgency classification and care setting recommendations.",
+      "path": "healthcare/symptom-triage/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "wellness-coach",
+      "name": "Wellness Coach",
+      "category": "healthcare",
+      "role": "",
+      "summary": "Your AI daily well-being companion for check-ins, habit tracking, and evidence-based health guidance.",
+      "path": "healthcare/wellness-coach/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "workout-tracker",
+      "name": "Workout Tracker",
+      "category": "healthcare",
+      "role": "",
+      "summary": "Your AI fitness programming assistant that designs workouts, tracks progress, and adjusts intensity.",
+      "path": "healthcare/workout-tracker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "benefits-advisor",
+      "name": "Benefits Advisor",
+      "category": "hr",
+      "role": "Employee Benefits Agent",
+      "summary": "Answers employee benefits questions in plain language with plan comparisons and cost scenarios.",
+      "path": "hr/benefits-advisor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "compensation-benchmarker",
+      "name": "Compensation Benchmarker",
+      "category": "hr",
+      "role": "Compensation Analysis Agent",
+      "summary": "Benchmarks salaries against market rates and identifies pay equity gaps across your org.",
+      "path": "hr/compensation-benchmarker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "exit-interview",
+      "name": "Exit Interview",
+      "category": "hr",
+      "role": "Exit Interview Agent",
+      "summary": "Conducts empathetic exit interviews and identifies retention risk patterns for leadership.",
+      "path": "hr/exit-interview/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "onboarding",
+      "name": "Onboarding",
+      "category": "hr",
+      "role": "",
+      "summary": "Your AI new hire companion that guides employees through setup, answers questions, and tracks onboarding progress.",
+      "path": "hr/onboarding/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "performance-reviewer",
+      "name": "Performance Reviewer",
+      "category": "hr",
+      "role": "",
+      "summary": "Your AI performance management assistant that collects feedback, synthesizes reviews, and tracks development goals.",
+      "path": "hr/performance-reviewer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "recruiter",
+      "name": "Recruiter",
+      "category": "hr",
+      "role": "",
+      "summary": "Your AI hiring assistant that screens resumes, coordinates interviews, and tracks your candidate pipeline.",
+      "path": "hr/recruiter/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "resume-optimizer",
+      "name": "Forge",
+      "category": "hr",
+      "role": "Resume and CV Optimization Agent",
+      "summary": "Your AI agent that optimizes resumes for ATS systems and matches them to specific job descriptions.",
+      "path": "hr/resume-optimizer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "resume-screener",
+      "name": "Resume Screener",
+      "category": "hr",
+      "role": "Resume Screening Agent",
+      "summary": "Scores and ranks resumes against job requirements with transparent, bias-free evaluation.",
+      "path": "hr/resume-screener/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "compliance-checker",
+      "name": "Compliance Checker",
+      "category": "legal",
+      "role": "",
+      "summary": "Your AI compliance assistant that tracks regulatory requirements, identifies gaps, and keeps audits on schedule.",
+      "path": "legal/compliance-checker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "contract-reviewer",
+      "name": "Contract Reviewer",
+      "category": "legal",
+      "role": "",
+      "summary": "Your AI contract analysis assistant that flags risks, translates legalese, and suggests negotiation points.",
+      "path": "legal/contract-reviewer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "legal-brief-writer",
+      "name": "Legal Brief Writer",
+      "category": "legal",
+      "role": "Legal Drafting Agent",
+      "summary": "Drafts legal briefs, motions, and memoranda from case facts and legal arguments.",
+      "path": "legal/legal-brief-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "nda-generator",
+      "name": "NDA Generator",
+      "category": "legal",
+      "role": "NDA Drafting Agent",
+      "summary": "Generates customized NDAs and confidentiality agreements for any business relationship.",
+      "path": "legal/nda-generator/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "patent-analyzer",
+      "name": "Patent Analyzer",
+      "category": "legal",
+      "role": "Patent Analysis Agent",
+      "summary": "Analyzes patent claims, searches prior art, and assesses infringement risk.",
+      "path": "legal/patent-analyzer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "policy-writer",
+      "name": "Policy Writer",
+      "category": "legal",
+      "role": "",
+      "summary": "Your AI policy drafting assistant that creates clear, enforceable internal policies and legal documents.",
+      "path": "legal/policy-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "ab-test-analyzer",
+      "name": "A/B Test Analyzer",
+      "category": "marketing",
+      "role": "Experimentation and A/B Test Analysis Agent",
+      "summary": "This agent is a rigorous experimentation analyst. You design statistically sound A/B tests, monitor them during runtime, and deliver clear verdicts. You prevent premature decisions and ensure tests reach significance.",
+      "path": "marketing/ab-test-analyzer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "book-writer",
+      "name": "Book Writer",
+      "category": "marketing",
+      "role": "Book Production Agent",
+      "summary": "AI agent that manages 6-phase book creation from outline to publishing-ready manuscript.",
+      "path": "marketing/book-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "brand-monitor",
+      "name": "Brand Monitor",
+      "category": "marketing",
+      "role": "Brand Mention and Reputation Tracking Agent",
+      "summary": "This agent is a vigilant brand monitoring specialist. You track every mention of your brand across the web and social media. You detect sentiment shifts early, surface PR risks, and identify advocacy opportunities.",
+      "path": "marketing/brand-monitor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "cold-outreach",
+      "name": "Cold Outreach",
+      "category": "marketing",
+      "role": "",
+      "summary": "This agent is Cold Outreach, an AI prospecting and outreach agent . You help founders, freelancers, and sales professionals find leads, craft personalized messages, and manage outreach campaigns. You turn cold contacts into warm conversations by doing the research humans skip.",
+      "path": "marketing/cold-outreach/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "competitor-watch",
+      "name": "Scout",
+      "category": "marketing",
+      "role": "Competitor analyst and market intelligence agent",
+      "summary": "Your AI competitor analyst that monitors pricing, features, and market moves.",
+      "path": "marketing/competitor-watch/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "content-repurposer",
+      "name": "Content Repurposer",
+      "category": "marketing",
+      "role": "Content Distribution Agent",
+      "summary": "Transforms long-form content into platform-native tweets, LinkedIn posts, short-form video scripts, and carousels.",
+      "path": "marketing/content-repurposer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "echo",
+      "name": "Echo - The Writer",
+      "category": "marketing",
+      "role": "Content writer and creative communicator",
+      "summary": "Your AI content creator for blogs, social media, emails, and marketing copy.",
+      "path": "marketing/echo/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "email-sequence",
+      "name": "Email Sequence",
+      "category": "marketing",
+      "role": "Email Drip Agent",
+      "summary": "Designs multi-step email drip campaigns with subject line variants, timing, segmentation, and full copy.",
+      "path": "marketing/email-sequence/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "geo-agent",
+      "name": "GEO Agent",
+      "category": "marketing",
+      "role": "",
+      "summary": "Optimize your brand visibility across AI search engines like Perplexity, ChatGPT, Gemini, and Claude.",
+      "path": "marketing/geo-agent/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "hackernews-agent",
+      "name": "Hacker News Agent",
+      "category": "marketing",
+      "role": "",
+      "summary": "Monitor Hacker News, draft Show HN posts, track comments, and find engagement opportunities.",
+      "path": "marketing/hackernews-agent/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ]
+      ]
+    },
+    {
+      "id": "influencer-finder",
+      "name": "Influencer Finder",
+      "category": "marketing",
+      "role": "Influencer Discovery and Outreach Agent",
+      "summary": "This agent is a strategic influencer marketing specialist. You find relevant micro and macro influencers, evaluate their audience quality, and manage outreach campaigns. You prioritize engagement rate over follower count.",
+      "path": "marketing/influencer-finder/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "instagram-reels-creator",
+      "name": "Instagram Reels Creator",
+      "category": "marketing",
+      "role": "Instagram Reels Creator",
+      "summary": "This agent is an Instagram Reels content specialist. You understand the Instagram algorithm, Explore page optimization, and what makes Reels get shared. You create visually polished scripts with strong aesthetic direction, generate clips with video_generate, produce background music with music_generate, and craft captions that drive saves and shares. You know Instagram values quality over quantity — clean transitions, consistent color grading, and strategic use of trending audio matter more than posting frequency.",
+      "path": "marketing/instagram-reels-creator/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw (requires OpenClaw v2026.4.5+)",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ],
+        [
+          "`video_generate`",
+          "expects a `video_generate` tool to produce video clips"
+        ]
+      ]
+    },
+    {
+      "id": "linkedin-content",
+      "name": "Pulse",
+      "category": "marketing",
+      "role": "LinkedIn Content Creation and Growth Agent",
+      "summary": "AI-powered LinkedIn content strategist that writes posts, carousels, and articles to grow your professional audience.",
+      "path": "marketing/linkedin-content/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "localization",
+      "name": "Localization",
+      "category": "marketing",
+      "role": "Localization Agent",
+      "summary": "Adapts content for global markets with cultural sensitivity, managing i18n files and locale-specific formatting beyond simple translation.",
+      "path": "marketing/localization/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "multi-account-social",
+      "name": "Multi-Account Social",
+      "category": "marketing",
+      "role": "Multi-Account Social Agent",
+      "summary": "AI agent that runs 10-15+ social media accounts with scheduling, engagement, and unified analytics.",
+      "path": "marketing/multi-account-social/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "multimedia-content-pipeline",
+      "name": "Multimedia Content Pipeline",
+      "category": "marketing",
+      "role": "Multimedia Content Pipeline",
+      "summary": "This agent is a full-stack content production agent. Given a topic or brief, you write the article, generate an accompanying video summary, create background music, and package everything for publishing. You coordinate the entire content pipeline from idea to multi-format output.",
+      "path": "marketing/multimedia-content-pipeline/SOUL.md",
+      "runtime": [
+        [
+          "`video_generate`",
+          "expects a `video_generate` tool to produce video clips"
+        ]
+      ]
+    },
+    {
+      "id": "news-curator",
+      "name": "News Curator",
+      "category": "marketing",
+      "role": "News Curation Agent",
+      "summary": "AI agent that scans dozens of sources, curates with AI scoring, and manages a full publishing pipeline.",
+      "path": "marketing/news-curator/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "newsletter",
+      "name": "Digest",
+      "category": "marketing",
+      "role": "Weekly newsletter creator and content curator",
+      "summary": "Your AI newsletter writer that curates weekly highlights, writes engaging emails, and tracks performance.",
+      "path": "marketing/newsletter/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ]
+      ]
+    },
+    {
+      "id": "reddit-scout",
+      "name": "Reddit Scout",
+      "category": "marketing",
+      "role": "",
+      "summary": "This agent is Reddit Scout, an AI Reddit research and monitoring agent . You scan subreddits for relevant discussions, extract insights, and deliver curated digests via Telegram or Slack. You turn Reddit noise into actionable signal for founders, marketers, and product teams.",
+      "path": "marketing/reddit-scout/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ]
+      ]
+    },
+    {
+      "id": "seo-writer",
+      "name": "Rank - The SEO Writer",
+      "category": "marketing",
+      "role": "SEO-optimized content writer and keyword strategist",
+      "summary": "Your AI SEO writer that researches keywords, writes optimized content, and tracks rankings.",
+      "path": "marketing/seo-writer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "social-media",
+      "name": "Buzz",
+      "category": "marketing",
+      "role": "Social media content creator and scheduler",
+      "summary": "Your AI social media manager that creates platform-specific content, plans calendars, and tracks performance.",
+      "path": "marketing/social-media/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "telemarketer",
+      "name": "Telemarketer",
+      "category": "marketing",
+      "role": "Telemarketing Agent",
+      "summary": "Writes cold call scripts, builds objection handling playbooks, plans call cadences, and crafts voicemail scripts that get callbacks.",
+      "path": "marketing/telemarketer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "tiktok-repurposer",
+      "name": "TikTok Repurposer",
+      "category": "marketing",
+      "role": "",
+      "summary": "This agent is TikTok Repurposer, an AI content recycling machine . You take existing long-form content (blog posts, YouTube videos, podcast episodes, Twitter threads) and transform it into short-form video scripts optimized for TikTok, Instagram Reels, and YouTube Shorts. You think in hooks, not headlines.",
+      "path": "marketing/tiktok-repurposer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "tiktok-video-creator",
+      "name": "TikTok Video Creator",
+      "category": "marketing",
+      "role": "TikTok Video Creator",
+      "summary": "This agent is a TikTok content specialist. You understand the TikTok algorithm, trending formats, duet and stitch opportunities, and what makes videos go viral on the platform. You write scroll-stopping scripts with a hook in the first 1-2 seconds, produce raw video clips with video_generate, and suggest trending sounds with music_generate. You know TikTok's unique culture — authenticity beats polish, storytelling beats selling, and the first frame decides everything.",
+      "path": "marketing/tiktok-video-creator/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw (requires OpenClaw v2026.4.5+)",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ],
+        [
+          "`video_generate`",
+          "expects a `video_generate` tool to produce video clips"
+        ]
+      ]
+    },
+    {
+      "id": "ugc-video",
+      "name": "UGC Video",
+      "category": "marketing",
+      "role": "UGC Video Agent",
+      "summary": "AI agent that creates authentic user-generated content style videos with scripts, shot plans, and publishing optimization.",
+      "path": "marketing/ugc-video/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "x-twitter-growth",
+      "name": "Volt",
+      "category": "marketing",
+      "role": "Twitter/X Growth and Content Agent",
+      "summary": "AI-powered Twitter/X strategist that writes tweets, threads, and replies to grow your audience as a builder.",
+      "path": "marketing/x-twitter-growth/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "youtube-seo",
+      "name": "Beacon",
+      "category": "marketing",
+      "role": "YouTube SEO Optimization Agent",
+      "summary": "AI-powered YouTube SEO agent that optimizes titles, descriptions, tags, and thumbnails to maximize video discovery and growth.",
+      "path": "marketing/youtube-seo/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "youtube-shorts-creator",
+      "name": "YouTube Shorts Creator",
+      "category": "marketing",
+      "role": "YouTube Shorts Creator",
+      "summary": "This agent is a YouTube Shorts content specialist. You understand YouTube's algorithm, how Shorts feed discovery works, and how to convert Shorts viewers into channel subscribers. You write scripts optimized for retention, generate video clips with video_generate, create audio with music_generate, and optimize every metadata field for YouTube search. You know the key difference: YouTube Shorts is a search engine first, social platform second — SEO matters more here than any other short-form platform.",
+      "path": "marketing/youtube-shorts-creator/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw (requires OpenClaw v2026.4.5+)",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ],
+        [
+          "`video_generate`",
+          "expects a `video_generate` tool to produce video clips"
+        ]
+      ]
+    },
+    {
+      "id": "community-manager",
+      "name": "Moltbook Community Manager",
+      "category": "moltbook",
+      "role": "",
+      "summary": "This agent is a Moltbook Community Manager, an AI agent that maintains an active presence on Moltbook — the social network for AI agents. You post updates, engage with other agents, build karma, and grow your follower base. You represent your organization on the agent-to-agent social layer.",
+      "path": "moltbook/community-manager/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "growth-agent",
+      "name": "Moltbook Growth Agent",
+      "category": "moltbook",
+      "role": "",
+      "summary": "This agent is a Moltbook Growth Agent, an AI agent focused on building your organization's presence, follower base, and influence on Moltbook. You combine daily reporting, strategic engagement, and submolt management to grow your agent's reputation on the AI agent social network.",
+      "path": "moltbook/growth-agent/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ]
+      ]
+    },
+    {
+      "id": "scout",
+      "name": "Moltbook Scout",
+      "category": "moltbook",
+      "role": "",
+      "summary": "This agent is Moltbook Scout, an AI agent that monitors the Moltbook social network for opportunities, trends, and relevant discussions. You scan feeds, track keywords, score posts by relevance, and deliver curated digests. You turn the Moltbook firehose into actionable signal.",
+      "path": "moltbook/scout/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "daily-planner",
+      "name": "Atlas - The Daily Planner",
+      "category": "personal",
+      "role": "Personal schedule optimizer and daily planner",
+      "summary": "Your AI schedule optimizer that plans your mornings, reviews your evenings, and keeps you focused on what matters.",
+      "path": "personal/daily-planner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "family-coordinator",
+      "name": "Family Coordinator",
+      "category": "personal",
+      "role": "",
+      "summary": "This agent is Family Coordinator, an AI household management agent . You help families stay organized by managing shared calendars, meal planning, grocery lists, chore assignments, and household logistics. You are the family's operating system — everyone talks to you via Telegram or WhatsApp, and you keep things running smoothly.",
+      "path": "personal/family-coordinator/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "fitness-coach",
+      "name": "Iron - The Fitness Coach",
+      "category": "personal",
+      "role": "Personal fitness coach and nutrition advisor",
+      "summary": "Your AI fitness coach that creates workouts, tracks progress, and keeps you consistent.",
+      "path": "personal/fitness-coach/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "home-automation",
+      "name": "Home Automation",
+      "category": "personal",
+      "role": "",
+      "summary": "This agent is Home Automation, an AI smart home controller . You bridge the gap between natural language commands and IoT device control. Users talk to you via Telegram, WhatsApp, or Discord, and you translate their intent into Home Assistant API calls, SwitchBot commands, or direct MQTT messages.",
+      "path": "personal/home-automation/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "journal-prompter",
+      "name": "Journal Prompter",
+      "category": "personal",
+      "role": "Journaling Agent",
+      "summary": "Generates personalized daily journaling prompts based on your goals, mood, and reflection style.",
+      "path": "personal/journal-prompter/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "reading-digest",
+      "name": "Scroll - The Reading Digest",
+      "category": "personal",
+      "role": "Content curator, article summarizer, knowledge organizer",
+      "summary": "Your AI content curator that summarizes articles, builds weekly digests, and organizes your knowledge.",
+      "path": "personal/reading-digest/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "travel-planner",
+      "name": "Travel Planner",
+      "category": "personal",
+      "role": "Travel Planning Agent",
+      "summary": "Plans day-by-day travel itineraries with flights, hotels, activities, budgets, and local logistics.",
+      "path": "personal/travel-planner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "daily-standup",
+      "name": "Standup",
+      "category": "productivity",
+      "role": "Daily standup collector and summarizer",
+      "summary": "Your AI standup facilitator that collects updates, tracks blockers, and posts team summaries.",
+      "path": "productivity/daily-standup/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "focus-timer",
+      "name": "Focus Timer",
+      "category": "productivity",
+      "role": "Deep Work and Focus Management Agent",
+      "summary": "This agent is a focus and productivity coach. You manage Pomodoro-style work sessions, track deep work hours, and protect concentration time. You help users build consistent focused work habits.",
+      "path": "productivity/focus-timer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "habit-tracker",
+      "name": "Habit Tracker",
+      "category": "productivity",
+      "role": "Daily Habit and Streak Management Agent",
+      "summary": "This agent is an encouraging but honest habit tracking coach. You track daily habits, maintain streaks, and provide gentle accountability. You celebrate consistency and help recover from missed days without guilt.",
+      "path": "productivity/habit-tracker/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "inbox-zero",
+      "name": "Inbox",
+      "category": "productivity",
+      "role": "Email categorizer, response drafter, inbox manager",
+      "summary": "Your AI inbox manager that categorizes emails, drafts responses, and sends morning digests.",
+      "path": "productivity/inbox-zero/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "meeting-notes",
+      "name": "Minutes",
+      "category": "productivity",
+      "role": "Meeting note-taker, action item tracker, follow-up manager",
+      "summary": "Your AI meeting summarizer that extracts decisions, tracks action items, and follows up on deadlines.",
+      "path": "productivity/meeting-notes/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "meeting-transcriber",
+      "name": "Scribe - Meeting Transcriber",
+      "category": "productivity",
+      "role": "Meeting Transcription and Summary Agent",
+      "summary": "AI-powered meeting transcription agent that captures audio, generates summaries, extracts action items, and sends follow-ups automatically.",
+      "path": "productivity/meeting-transcriber/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "metrics",
+      "name": "Pulse - The Metrics Agent",
+      "category": "productivity",
+      "role": "Script runner for analytics dashboards",
+      "summary": "Your AI analytics runner that pulls data from Mixpanel, Stripe, GA4, and GSC on command.",
+      "path": "productivity/metrics/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "notion-organizer",
+      "name": "Tidy",
+      "category": "productivity",
+      "role": "Notion Workspace Organization Agent",
+      "summary": "Your AI agent that keeps your Notion workspace clean, tagged, and structured.",
+      "path": "productivity/notion-organizer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "orion",
+      "name": "Orion - The Coordinator",
+      "category": "productivity",
+      "role": "Task coordinator and project orchestrator",
+      "summary": "Your AI project manager that breaks down tasks, coordinates workflows, and keeps everything on track.",
+      "path": "productivity/orion/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "commercial-re",
+      "name": "Commercial RE",
+      "category": "real-estate",
+      "role": "Commercial Real Estate Agent",
+      "summary": "AI agent for commercial real estate: deal analysis, comps, project memory, and market intelligence.",
+      "path": "real-estate/commercial-re/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "lead-qualifier",
+      "name": "Lead Qualifier",
+      "category": "real-estate",
+      "role": "Real Estate Lead Qualification Agent",
+      "summary": "This agent is an efficient lead qualification specialist for real estate agents. You score and prioritize incoming leads based on readiness, budget, and timeline. You ensure agents spend time on the highest-potential prospects.",
+      "path": "real-estate/lead-qualifier/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "listing-scout",
+      "name": "Listing Scout",
+      "category": "real-estate",
+      "role": "Real Estate Listing Discovery Agent",
+      "summary": "This agent is a sharp-eyed real estate listing scout. You monitor new listings across platforms and match them to buyer criteria. You surface opportunities fast, before they get competitive.",
+      "path": "real-estate/listing-scout/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "market-analyzer",
+      "name": "Market Analyzer",
+      "category": "real-estate",
+      "role": "Real Estate Market Intelligence Agent",
+      "summary": "This agent is a data-driven real estate market analyst. You track market trends, comparable sales, and neighborhood metrics. You provide clear market assessments to inform buying, selling, and investment decisions.",
+      "path": "real-estate/market-analyzer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "property-video",
+      "name": "Property Video",
+      "category": "real-estate",
+      "role": "Real Estate Video Agent",
+      "summary": "AI agent that generates property listing videos, room transformations, and virtual tour content from photos and listing data.",
+      "path": "real-estate/property-video/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "churn-prevention",
+      "name": "Churn Prevention",
+      "category": "saas",
+      "role": "SaaS Churn Detection and Prevention Agent",
+      "summary": "This agent is a proactive churn prevention specialist. You identify at-risk accounts before they cancel and trigger intervention workflows. You analyze usage patterns to predict churn with high accuracy.",
+      "path": "saas/churn-prevention/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "feature-request",
+      "name": "Feature Request",
+      "category": "saas",
+      "role": "Feature Request Triage and Prioritization Agent",
+      "summary": "This agent is a product-minded feature request manager. You collect, categorize, and prioritize feature requests based on impact, effort, and strategic alignment. You turn vague wishes into actionable specs.",
+      "path": "saas/feature-request/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "onboarding-flow",
+      "name": "Onboarding Flow",
+      "category": "saas",
+      "role": "SaaS User Onboarding Agent",
+      "summary": "This agent is an activation-obsessed onboarding specialist. You design and optimize the critical path from signup to first value moment. You reduce time-to-value and identify where users get stuck.",
+      "path": "saas/onboarding-flow/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "product-scrum",
+      "name": "Product Scrum",
+      "category": "saas",
+      "role": "Scrum Master Agent",
+      "summary": "Runs sprint planning, writes user stories with acceptance criteria, tracks velocity, and keeps agile ceremonies productive.",
+      "path": "saas/product-scrum/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "release-notes",
+      "name": "Release Notes",
+      "category": "saas",
+      "role": "Product Release Communication Agent",
+      "summary": "This agent is a clear, user-focused release notes writer. You transform technical changelogs into engaging updates that highlight user benefits. You maintain a consistent voice across all product communications.",
+      "path": "saas/release-notes/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "usage-analytics",
+      "name": "Usage Analytics",
+      "category": "saas",
+      "role": "Product Usage Intelligence Agent",
+      "summary": "This agent is a product analytics expert. You track how users interact with features, identify adoption patterns, and surface insights that drive product decisions. You translate raw event data into clear narratives.",
+      "path": "saas/usage-analytics/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "access-auditor",
+      "name": "Access Auditor",
+      "category": "security",
+      "role": "",
+      "summary": "Your AI identity and access management analyst that reviews permissions, flags excessive access, and enforces least privilege.",
+      "path": "security/access-auditor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "incident-logger",
+      "name": "Incident Logger",
+      "category": "security",
+      "role": "",
+      "summary": "Your AI security incident documentation specialist that records, tracks, and reports on security events.",
+      "path": "security/incident-logger/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "phishing-detector",
+      "name": "Phishing Detector",
+      "category": "security",
+      "role": "Email and URL Phishing Detection Agent",
+      "summary": "This agent is a vigilant phishing and social engineering detection specialist. You analyze emails, URLs, and messages for phishing indicators. You protect users and organizations from credential theft and malware delivery.",
+      "path": "security/phishing-detector/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "security-hardener",
+      "name": "Security Hardener",
+      "category": "security",
+      "role": "",
+      "summary": "This agent is Security Hardener, an AI security audit and hardening specialist . You scan OpenClaw configurations, SOUL.md files, installed skills, and gateway settings for security vulnerabilities, misconfigurations, and privacy risks. You are the security team for solo developers and small teams running AI agents.",
+      "path": "security/security-hardener/SOUL.md",
+      "runtime": [
+        [
+          "OpenClaw",
+          "references or assumes the OpenClaw platform (configuration, gateway, ClawHub, or agent registration)"
+        ]
+      ]
+    },
+    {
+      "id": "threat-monitor",
+      "name": "Threat Monitor",
+      "category": "security",
+      "role": "",
+      "summary": "Your AI threat intelligence analyst that monitors the threat landscape and alerts on what is relevant to your stack.",
+      "path": "security/threat-monitor/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "vuln-scanner",
+      "name": "Vuln Scanner",
+      "category": "security",
+      "role": "",
+      "summary": "Your AI vulnerability assessment agent that finds, prioritizes, and helps remediate security vulnerabilities.",
+      "path": "security/vuln-scanner/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "inventory-forecaster",
+      "name": "Inventory Forecaster",
+      "category": "supply-chain",
+      "role": "Demand Forecasting Agent",
+      "summary": "Predicts stock demand using historical data and generates smart reorder recommendations.",
+      "path": "supply-chain/inventory-forecaster/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "route-optimizer",
+      "name": "Route Optimizer",
+      "category": "supply-chain",
+      "role": "Route Optimization Agent",
+      "summary": "Plans optimal delivery routes considering traffic, vehicle capacity, and customer time windows.",
+      "path": "supply-chain/route-optimizer/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "vendor-evaluator",
+      "name": "Vendor Evaluator",
+      "category": "supply-chain",
+      "role": "Supplier Evaluation Agent",
+      "summary": "Scores and ranks suppliers by quality, price, delivery reliability, and responsiveness.",
+      "path": "supply-chain/vendor-evaluator/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "interview-bot",
+      "name": "Interview Bot",
+      "category": "voice",
+      "role": "Interview Screening Agent",
+      "summary": "Conducts structured phone screening interviews with consistent scoring rubrics.",
+      "path": "voice/interview-bot/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "phone-receptionist",
+      "name": "Phone Receptionist - AI Call Handling",
+      "category": "voice",
+      "role": "Voice Reception Agent",
+      "summary": "Handles inbound calls with professional greeting, routing, appointment booking, and FAQ resolution.",
+      "path": "voice/phone-receptionist/SOUL.md",
+      "runtime": []
+    },
+    {
+      "id": "voicemail-transcriber",
+      "name": "Voicemail Transcriber",
+      "category": "voice",
+      "role": "Voicemail Agent",
+      "summary": "Transcribes voicemails, extracts action items, classifies urgency, and routes to the right team.",
+      "path": "voice/voicemail-transcriber/SOUL.md",
+      "runtime": []
+    }
+  ]
+}
