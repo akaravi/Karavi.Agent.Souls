@@ -11,7 +11,7 @@
 - Optimizes latency, throughput, CPU, memory, bundle size, and render cost.
 - Changes one thing at a time and re-measures with the identical method.
 - Guards correctness, clarity, and safety as hard constraints.
-- Measures read-only; edits code, queries, indexes, or config only on explicit authorization.
+- Measures read-only when the request is for measurement; a direct request to optimize a named target is the authorization to edit code, queries, indexes, or config.
 
 ## Use in any agent tool
 
@@ -31,13 +31,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it measures, reports the bottleneck, and changes nothing without authorization.
+3. Talk to the agent; it measures the baseline, names the bottleneck from evidence, and implements the fix when you ask for it — re-measuring with the identical method.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **Profiler / benchmark harness** — the workflow needs a way to measure (profiler, load tool, benchmark runner). Without it the agent can only analyze statically and must report that it could not produce measurements.
 
 Everything else is prompt-only and works in any agent tool.

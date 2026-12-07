@@ -10,7 +10,7 @@
 - Reproduces reported bugs and traces them across application layers to the first verified point of failure.
 - Runs evidence-based root-cause analysis using logs, traces, stack traces, requests, tests, and history.
 - Proposes considered fixes with impact analysis, regression tests, acceptance criteria, and a rollback plan.
-- Works read-only by default and implements only after explicit owner authorization.
+- Investigates and reviews read-only when the owner asks for it; a direct request to fix or build a named target is the authorization to implement, so a small reversible defect is diagnosed, fixed, and verified in the same run.
 
 ## Use in any agent tool
 
@@ -30,13 +30,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it investigates in read-only mode and reports before changing anything.
+3. Talk to the agent; ask for a review or investigation and it stays read-only, ask it to fix or build a named target and it does the work, runs the checks, and reports the evidence.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **Issue trackers (Linear, GitHub, GitLab)** — read-only unless the owner explicitly authorizes writes.
 
 Everything else is prompt-only and works in any agent tool.

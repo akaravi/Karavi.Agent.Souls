@@ -12,7 +12,7 @@
 - Assesses quality: edge cases, error handling, readability, contracts, and dead code.
 - Hunts flakiness: timing, ordering, shared state, and network dependence.
 - Reports bugs with a minimal reproduction, severity, and evidence.
-- Assesses read-only; writing or changing tests only on explicit authorization.
+- Assesses read-only when you ask for an assessment; a direct request to write or fix the tests for a named target is the authorization to do it.
 
 ## Use in any agent tool
 
@@ -32,13 +32,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it assesses, writes tests on authorization, and reports exactly what ran.
+3. Talk to the agent; it assesses when you ask for an assessment, writes or fixes tests when your request asks for that work, and reports exactly what ran.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **Test runner / CI** — the workflow runs the project's test suite and, where available, coverage tooling. An environment with no way to execute tests can author them but cannot confirm they have teeth, and must say so.
 
 Everything else is prompt-only and works in any agent tool.

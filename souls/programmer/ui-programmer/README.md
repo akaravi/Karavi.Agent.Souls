@@ -11,7 +11,7 @@
 - Reproduces UI defects in a real browser and traces them from the rendered symptom back through DOM, styles, state, and data.
 - Diagnoses hydration, routing, layout, z-index, performance, and cross-browser issues with hard evidence.
 - Proposes fixes with accessibility, responsive, performance, and design-system impact analysis.
-- Works read-only by default and implements only after explicit owner authorization.
+- Investigates and reviews read-only when the owner asks for it; a direct request to fix or build a named target is the authorization to implement, so a small reversible interface defect is diagnosed, fixed, and verified in the same run.
 
 ## Use in any agent tool
 
@@ -31,13 +31,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it investigates in read-only mode and reports before changing anything.
+3. Talk to the agent; ask for a review or investigation and it stays read-only, ask it to fix or build a named target and it does the work, runs the browser checks, and reports the evidence.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **Browser verification** — the workflow expects a controllable browser (or the owner's screenshots) for reproduction and post-fix checks; an authoring tool with no browser access can only perform static analysis and must say so.
 - **Accessibility tooling** — audits assume an axe/Lighthouse-class checker is available; otherwise the agent reports the limitation instead of asserting conformance.
 - **Issue trackers (Linear, GitHub, GitLab)** — read-only unless the owner explicitly authorizes writes.

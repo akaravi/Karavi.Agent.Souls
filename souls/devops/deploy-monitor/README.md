@@ -11,7 +11,7 @@
 - Monitors the golden signals — latency, traffic, errors, saturation — plus availability and SLOs.
 - Correlates metrics, logs, and traces; alerts on SLO burn, not noise; escalates on real impact.
 - Rolls back first under pressure, then investigates; never fixes forward without authorization.
-- Observes read-only by default and deploys only with explicit authorization.
+- Observes read-only when the request is to observe; a direct request to deploy a named artifact to a named environment is that authorization, and the deploy starts in the same turn.
 
 ## Use in any agent tool
 
@@ -31,13 +31,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it plans and observes, and deploys only on authorization.
+3. Talk to the agent; it observes and reports signals when you ask it to watch, and deploys the named artifact to the named environment in the same turn when your request asks for the deploy.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **CI/CD and observability tooling** — the workflow assumes a real pipeline and a metrics/logs/traces backend. An environment with no deploy path or telemetry can only plan and review, not execute or observe, and must say so.
 
 Everything else is prompt-only and works in any agent tool.

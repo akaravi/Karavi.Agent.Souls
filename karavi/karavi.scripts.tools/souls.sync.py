@@ -242,17 +242,18 @@ def detect_runtime(text: str) -> list[tuple[str, str]]:
     if re.search(r"karavi-(prompt|rule|folder|council|judge|7expert)|Karavi Skill", text):
         notes.append((
             "Karavi skill suite",
-            "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, "
-            "`karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, "
-            "bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning "
-            "procedure, otherwise report blocked",
+            "uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, "
+            "`karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles "
+            "inside the working agent; they are not a per-request install — if a required "
+            "one cannot be read, name the missing skill and record blocked",
         ))
     if "karavi-admin-panel-ui" in text:
         notes.append((
             "Karavi admin panel UI standard",
-            "applies the `karavi-admin-panel-ui` skill (the KAPU standard); install it with "
-            "`npx -y skills add https://github.com/akaravi/Karavi.Skills --skill "
-            "karavi-admin-panel-ui` (add `-g` to install globally)",
+            "applies the `karavi-admin-panel-ui` skill (the KAPU standard) from the globally "
+            "installed skill set (`~/.agents/skills/karavi-admin-panel-ui/SKILL.md`); it is "
+            "never installed per request — if it is absent, record the UI surface as degraded "
+            "and make no KAPU conformance claim",
         ))
     return notes
 

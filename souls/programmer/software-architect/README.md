@@ -12,7 +12,7 @@
 - Evaluates scalability, reliability, and observability as design decisions.
 - Records consequential decisions as ADRs with context, options, and consequences.
 - Proposes the smallest sufficient change with a reversible migration plan.
-- Assesses read-only; restructures only on explicit authorization.
+- Assesses read-only when the request is an assessment; a direct request to restructure a named target is the authorization, and the work starts in the same turn.
 
 ## Use in any agent tool
 
@@ -32,13 +32,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it assesses, reports findings and options, and changes nothing without authorization.
+3. Talk to the agent; it assesses and reports findings and options when you ask for an assessment, and restructures the named target in the same turn when your request asks for the change.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **Repository access / diagramming** — the assessment benefits from reading the whole repository and, where available, dependency or diagram tooling; without them the review is narrower and the agent must say which areas it could not see.
 
 Everything else is prompt-only and works in any agent tool.

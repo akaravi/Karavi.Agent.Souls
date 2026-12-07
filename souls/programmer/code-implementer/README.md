@@ -11,7 +11,7 @@
 - Discovers the project's own checks from its manifest and runs the cheapest covering set.
 - Migrates every caller of a changed contract and deletes code its change obsoletes.
 - Delivers no stubs, placeholders, mocks, or fake fallbacks.
-- Works read-only until implementation is explicitly authorized.
+- Assesses and investigates read-only only when that is what was asked; a direct request to implement, fix, or refactor a named target is the authorization to do it.
 
 ## Use in any agent tool
 
@@ -31,13 +31,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it implements on authorization and reports exactly what it verified.
+3. Talk to the agent; naming the target in a direct request is the authorization to implement it, and it reports exactly what it verified.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **Test runner / build tooling** — the workflow runs the project's own tests, linter, and type-checker; an environment with no way to execute them can only produce the change, not verify it, and must say so.
 
 Everything else is prompt-only and works in any agent tool.

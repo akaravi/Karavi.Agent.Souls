@@ -12,7 +12,7 @@
 - Tests one hypothesis at a time, each with a cheap falsifying experiment.
 - Applies the minimal fix at the cause plus a regression test that fails without it.
 - Verifies against the original failing case, adjacent cases, and the touching tests.
-- Investigates read-only; edits only on explicit authorization.
+- Investigates read-only when an investigation is what was asked; a defect report is a request for the defect to be gone, so a small reversible fix is implemented and verified in the same run.
 
 ## Use in any agent tool
 
@@ -32,13 +32,13 @@
 | **OpenClaw** | `~/.openclaw/agents/<name>/agent/SOUL.md` |
 | **Any chat/API bot** | Paste `SOUL.md` as the system prompt |
 
-3. Talk to the agent; it investigates, reports the cause, and fixes only on authorization.
+3. Talk to the agent; a defect report authorizes diagnosing and fixing it, and it reports the cause plus exactly what it verified.
 
 See the [master guide](../../README.md) and [import recipes](../../IMPORT.md).
 
 ## Runtime notes
 
-- **Karavi skill suite (required)** — the persona requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`). If any required skill is missing, follow the Mandatory Global Skill Bootstrap & Self-Provisioning procedure before proceeding; if it cannot be bootstrapped, report **blocked** rather than continuing, and never claim a skill ran when it did not.
+- **Karavi skill suite (required)** — the persona uses the globally installed Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`) as roles inside the working agent; they are not a per-request install. Never claim a skill ran when it did not: if a required one cannot be read, name the exact missing skill and record **blocked** for that dependency instead of inventing its procedure.
 - **Reproduction environment** — effective debugging needs a way to run the failing case (test runner, build, or debugger, and the ability to isolate state). Without it, the agent can only analyze statically and must say which failures it could not reproduce.
 
 Everything else is prompt-only and works in any agent tool.
