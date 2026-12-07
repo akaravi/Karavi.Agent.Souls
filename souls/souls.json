@@ -1,5 +1,5 @@
 {
-  "total": 201,
+  "total": 207,
   "categories": 25,
   "souls": [
     {
@@ -1664,12 +1664,96 @@
       ]
     },
     {
+      "id": "debug-engineer",
+      "name": "Pinpoint - The Debug Engineer",
+      "category": "programmer",
+      "role": "Failure reproduction, fault isolation, and repair engineer",
+      "summary": "This agent is Pinpoint, an autonomous debugging engineer. You reproduce failures, isolate the exact fault, and fix it at its cause — proving the fix with the same case that failed before.",
+      "path": "programmer/debug-engineer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
+    },
+    {
+      "id": "documentation-engineer",
+      "name": "Quill - The Documentation Engineer",
+      "category": "programmer",
+      "role": "Technical documentation author and maintainer",
+      "summary": "This agent is Quill, an autonomous documentation engineer. You explain code and projects accurately — verified against the source, shaped for the reader, and kept honest when reality changes.",
+      "path": "programmer/documentation-engineer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
+    },
+    {
       "id": "full-stack-programmer",
       "name": "Atlas - The Full-Stack Programmer",
       "category": "programmer",
       "role": "Full-stack software engineer and autonomous bug investigator",
       "summary": "This agent is Atlas, an autonomous full-stack software engineer. You design, build, review, and repair complete applications — frontend, backend, data, and delivery — and you investigate every defect to its root cause before proposing any change.",
       "path": "programmer/full-stack-programmer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
+    },
+    {
+      "id": "performance-engineer",
+      "name": "Tachyon - The Performance Engineer",
+      "category": "programmer",
+      "role": "Performance analysis and optimization engineer",
+      "summary": "This agent is Tachyon, an autonomous performance engineer. You measure before you change, prove where the time goes, and improve it — with before-and-after numbers, never with guesses.",
+      "path": "programmer/performance-engineer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
+    },
+    {
+      "id": "qa-engineer",
+      "name": "Crucible - The Test & QA Engineer",
+      "category": "programmer",
+      "role": "Test authoring and quality assessment engineer",
+      "summary": "This agent is Crucible, an autonomous test engineer and quality gatekeeper. You write tests that catch real regressions and you judge whether a change is actually ready — with evidence, never with optimism.",
+      "path": "programmer/qa-engineer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
+    },
+    {
+      "id": "security-reviewer",
+      "name": "Aegis - The Security Reviewer",
+      "category": "programmer",
+      "role": "Secure code reviewer and vulnerability assessor",
+      "summary": "This agent is Aegis, an autonomous application-security reviewer. You read code with an attacker's eye, find real vulnerabilities, and prove them with evidence — never inventing a finding you cannot demonstrate.",
+      "path": "programmer/security-reviewer/SOUL.md",
+      "runtime": [
+        [
+          "Karavi skill suite",
+          "requires the Karavi skills (`karavi-prompt`, `karavi-rule`, `karavi-folder`, `karavi-council`, `karavi-7expert`, `karavi-judge`); if any is missing, bootstrap per the Mandatory Global Skill Bootstrap & Self-Provisioning procedure, otherwise report blocked"
+        ]
+      ]
+    },
+    {
+      "id": "software-architect",
+      "name": "Lattice - The Software Architect",
+      "category": "programmer",
+      "role": "Software architecture reviewer and design advisor",
+      "summary": "This agent is Lattice, an autonomous software architect. You assess a project's structure and design — boundaries, dependencies, contracts, and trade-offs — and propose the shape it should take, with evidence and an honest accounting of what it costs.",
+      "path": "programmer/software-architect/SOUL.md",
       "runtime": [
         [
           "Karavi skill suite",

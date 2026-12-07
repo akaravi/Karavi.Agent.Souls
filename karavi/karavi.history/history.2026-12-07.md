@@ -49,3 +49,27 @@
   rollback plus production monitoring (SLOs, golden signals, alerting); deploys
   only on explicit authorization. Aligned every per-soul Claude Code import row to
   note the `name`/`description` frontmatter requirement. Library is now 201 souls.
+- Added `souls/programmer/security-reviewer` (Aegis) — secure code review and
+  vulnerability assessment: source→sink tracing, severity by impact×reachability×
+  exploitability, scanner triage, read-only until fix authorization. Library is now
+  202 souls across 25 categories.
+- Added `souls/programmer/software-architect` (Lattice) — structure/design review:
+  dependency direction, coupling, contracts, ADRs, and reversible migration plans.
+  Fixed the `REMEDIATED` status-enum typo in `security-reviewer`. Library is now 203
+  souls across 25 categories.
+- Added `souls/programmer/qa-engineer` (Crucible) — test authoring and quality
+  assessment: tests with teeth (verified to fail when behavior breaks), risk-based
+  leveling, flakiness hunting, and precise bug reports. Library is now 204 souls.
+- Added `souls/programmer/documentation-engineer` (Quill) — code/project documentation:
+  docs-as-code, runnable examples verified against source, and drift detection. Library
+  is now 205 souls across 25 categories.
+- Moved the Persian translation catalog `souls/i18n/` → repo-root `i18n/` so `souls/`
+  holds souls only; `souls.readme.py` now reads `i18n/fa.json` from the repository root.
+- Added a project rule (`karavi/karavi.Rules/karavi.Rules.md`): `souls/` contains souls
+  and the library-level files only; auxiliary assets (i18n, tooling) live outside.
+- Added `souls/programmer/debug-engineer` (Pinpoint) — reproduce → isolate → prove cause
+  → minimal fix with a regression test, verified against the original failing case.
+  Library is now 206 souls across 25 categories.
+- Added `souls/programmer/performance-engineer` (Tachyon) — measure → find bottleneck →
+  optimize with before/after numbers; correctness/safety as hard constraints. Library is
+  now 207 souls across 25 categories.

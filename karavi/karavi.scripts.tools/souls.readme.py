@@ -2,8 +2,8 @@
 """Build the repository-root README.md from souls/souls.json.
 
 Bilingual (Persian + English), iconised, with one table per category linking
-every soul and its SOUL.md. Persian per-soul descriptions come from
-souls/i18n/fa.json. Deterministic: rerunning yields identical output.
+every soul and its SOUL.md. Persian per-soul descriptions come from the
+repo-root i18n/fa.json. Deterministic: rerunning yields identical output.
 
 Usage: python souls.readme.py [--souls PATH] [--out PATH]
 """
@@ -64,7 +64,7 @@ def shorten(text: str, limit: int = 160) -> str:
 def build(souls_path: Path) -> str:
     data = json.loads(souls_path.read_text(encoding="utf-8"))
     souls = data["souls"]
-    fa_path = souls_path.parent / "i18n" / "fa.json"
+    fa_path = souls_path.parent.parent / "i18n" / "fa.json"
     if not fa_path.exists():
         raise SystemExit(f"missing Persian catalog: {fa_path}")
     fa: dict[str, str] = json.loads(fa_path.read_text(encoding="utf-8"))
@@ -74,7 +74,7 @@ def build(souls_path: Path) -> str:
     blanks = sorted(k for k, v in fa.items() if not str(v).strip())
     if missing or extra or blanks or len(fa) != len(souls):
         raise SystemExit(
-            "Persian catalog (souls/i18n/fa.json) out of sync with souls.json:\n"
+            "Persian catalog (i18n/fa.json) out of sync with souls.json:\n"
             f"  missing ids: {missing}\n  extra ids: {extra}\n  empty values: {blanks}\n"
             f"  counts: fa={len(fa)} souls={len(souls)}"
         )
@@ -109,7 +109,7 @@ def build(souls_path: Path) -> str:
         "| 📖 | [راهنمای کامل / Master guide](souls/README.md) | ساختار کتابخانه، نحوهٔ استفاده، categories |",
         "| ⬇️ | [راهنمای نصب / Import recipes](souls/IMPORT.md) | گام‌به‌گام برای هر ابزار عامل |",
         "| 🗂️ | [ایندکس ماشین‌خوان / Machine index](souls/souls.json) | `id`, `name`, `category`, `role`, `path`, `runtime` |",
-        "| 🌐 | [توضیحات فارسی / Persian descriptions](souls/i18n/fa.json) | توضیح کوتاه فارسی هر soul |",
+        "| 🌐 | [توضیحات فارسی / Persian descriptions](i18n/fa.json) | توضیح کوتاه فارسی هر soul |",
         "| ⚖️ | [لایسنس / License](souls/LICENSE) | MIT |",
         "| 🏷️ | [انتساب / Attribution](souls/ATTRIBUTION.md) | منبع و تغییرات |",
         "",

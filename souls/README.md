@@ -72,7 +72,7 @@ step, or a `video_generate` tool. Those are requirements of a specific runtime a
 must be mapped to your platform's equivalent (or dropped) before use.
 
 Souls that carry such references are listed in `souls.json` under the `runtime`
-field and show a **Runtime notes** section in their README. Current set (16):
+field and show a **Runtime notes** section in their README. Current set (22):
 
 | Soul | Runtime-specific reference |
 |---|---|
@@ -91,6 +91,12 @@ field and show a **Runtime notes** section in their README. Current set (16):
 | [`full-stack-programmer`](./programmer/full-stack-programmer/) | Karavi skill suite (required) |
 | [`ui-programmer`](./programmer/ui-programmer/) | Karavi skill suite (required) |
 | [`code-implementer`](./programmer/code-implementer/) | Karavi skill suite (required) |
+| [`security-reviewer`](./programmer/security-reviewer/) | Karavi skill suite (required) |
+| [`software-architect`](./programmer/software-architect/) | Karavi skill suite (required) |
+| [`qa-engineer`](./programmer/qa-engineer/) | Karavi skill suite (required) |
+| [`documentation-engineer`](./programmer/documentation-engineer/) | Karavi skill suite (required) |
+| [`debug-engineer`](./programmer/debug-engineer/) | Karavi skill suite (required) |
+| [`performance-engineer`](./programmer/performance-engineer/) | Karavi skill suite (required) |
 | [`deploy-monitor`](./devops/deploy-monitor/) | Karavi skill suite (required) |
 
 For a fully runtime-neutral import, use the **prompt-only path** in
@@ -146,10 +152,11 @@ It behaves differently for the two kinds of soul:
 - **Upstream souls** — it rewrites each `<category>/<soul>/SOUL.md` (upstream content
   with the "powered by OpenClaw" coupling removed) and that soul's `README.md`.
 - **Locally-authored souls** — currently `programmer/`
-  (`full-stack-programmer`, `ui-programmer`, `code-implementer`) and
-  `devops/deploy-monitor` — are **never rewritten**. The tool only *indexes* them (so
-  they appear in `souls.json`) and regenerates their category `README.md`; their
-  `SOUL.md` and hand-written `README.md` are left untouched.
+  (`full-stack-programmer`, `ui-programmer`, `code-implementer`, `security-reviewer`,
+  `software-architect`, `qa-engineer`, `documentation-engineer`, `debug-engineer`,
+  `performance-engineer`) and `devops/deploy-monitor` — are **never rewritten**. The tool
+  only *indexes* them (so they appear in `souls.json`) and regenerates their category
+  `README.md`; their `SOUL.md` and hand-written `README.md` are left untouched.
 
 In both cases it also rewrites every category `README.md` and `souls.json`. This
 master README, `IMPORT.md`, `LICENSE`, and `ATTRIBUTION.md` are maintained by hand.
